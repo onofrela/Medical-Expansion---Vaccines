@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <!-- Hillbilly: anti-vax trait forced -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PawnKindDef[defName="K4G_Murica_Hillbilly"]</xpath>
+    <value>
+      <forcedTraits>
+        <AntiVaccinator>0</AntiVaccinator>
+      </forcedTraits>
+    </value>
+  </Operation>
+
+  <!-- ShirtlessManiac: anti-vax trait forced -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PawnKindDef[defName="K4G_Murica_ShirtlessManiac"]</xpath>
+    <value>
+      <forcedTraits>
+        <AntiVaccinator>0</AntiVaccinator>
+      </forcedTraits>
+    </value>
+  </Operation>
+</Patch>

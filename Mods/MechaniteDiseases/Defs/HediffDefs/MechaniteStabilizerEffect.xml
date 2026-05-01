@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef Name="MechaniteStabilizer_Base" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1.0</initialSeverity>
+    <maxSeverity>2.0</maxSeverity>
+    <stages>
+      <li>
+        <label>active</label>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="MechaniteStabilizer_Base">
+    <defName>MechaniteStabilizer_Medical</defName>
+    <label>mechanite stabilizer (medical)</label>
+    <description>Maintenance mechanites and inhibitor compounds are suppressing the pathological expression of medical mechanites, keeping pain and rest penalties at minimum.\n\nLasts ~60 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <linkedDiseaseDefName>MedicalMechanites</linkedDiseaseDefName>
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.49</maxDiseaseSeverity>
+        <forceDirectDecay>false</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="MechaniteStabilizer_Base">
+    <defName>MechaniteStabilizer_Berserker</defName>
+    <label>mechanite stabilizer (berserker)</label>
+    <description>Maintenance mechanites and inhibitor compounds are suppressing the violent control routines of berserker mechanites, preventing berserk episodes and reducing pain to minimum.\n\nLasts ~60 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <linkedDiseaseDefName>BerserkerMechanites</linkedDiseaseDefName>
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.49</maxDiseaseSeverity>
+        <forceDirectDecay>false</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="MechaniteStabilizer_Base">
+    <defName>MechaniteStabilizer_Trainer</defName>
+    <label>mechanite stabilizer (trainer)</label>
+    <description>Maintenance mechanites and inhibitor compounds are suppressing the painful expression of trainer mechanites, preserving cognitive enhancements without the pain.\n\nLasts ~60 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <linkedDiseaseDefName>TrainerMechanites</linkedDiseaseDefName>
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.49</maxDiseaseSeverity>
+        <forceDirectDecay>false</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="NanoNeutralizerBase">
+    <defName>NanoNeutralizer_MedicalMechanites_Effect</defName>
+    <label>mechanite neutraliser (medical)</label>
+    <description>A swarm of hostile-mechanite disruptors is active in this pawn's body, aggressively dismantling medical mechanites at the molecular level. The infestation will be fully cleared within hours. Residual disruptors continue patrolling, providing protection for ~120 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>500.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.001</maxDiseaseSeverity>
+        <nonImmunityTickMultiplier>0.001</nonImmunityTickMultiplier>
+        <linkedDiseaseDefName>MedicalMechanites</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="NanoNeutralizerBase">
+    <defName>NanoNeutralizer_BerserkerMechanites_Effect</defName>
+    <label>mechanite neutraliser (berserker)</label>
+    <description>A swarm of hostile-mechanite disruptors is active in this pawn's body, aggressively dismantling berserker mechanites at the molecular level. The infestation will be fully cleared within hours. Residual disruptors continue patrolling, providing protection for ~120 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>500.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.001</maxDiseaseSeverity>
+        <nonImmunityTickMultiplier>0.001</nonImmunityTickMultiplier>
+        <linkedDiseaseDefName>BerserkerMechanites</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="NanoNeutralizerBase">
+    <defName>NanoNeutralizer_TrainerMechanites_Effect</defName>
+    <label>mechanite neutraliser (trainer)</label>
+    <description>A swarm of hostile-mechanite disruptors is active in this pawn's body, aggressively dismantling trainer mechanites at the molecular level. The infestation will be fully cleared within hours. Residual disruptors continue patrolling, providing protection for ~120 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>500.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.001</maxDiseaseSeverity>
+        <nonImmunityTickMultiplier>0.001</nonImmunityTickMultiplier>
+        <linkedDiseaseDefName>TrainerMechanites</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef Name="MechaniteStabilizer_Primed_Base" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1.0</initialSeverity>
+    <maxSeverity>2.0</maxSeverity>
+    <stages>
+      <li>
+        <label>active</label>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="MechaniteStabilizer_Primed_Base">
+    <defName>MechaniteStabilizer_Primed_Medical</defName>
+    <label>mechanite stabilizer (medical)</label>
+    <description>Reprogramming nanobots are circulating, ready to begin integrating medical mechanites. If medical mechanites are detected, the 2-day integration process will begin automatically.\n\nLasts ~60 days if no mechanites are detected.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <linkedDiseaseDefName>MedicalMechanites</linkedDiseaseDefName>
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.49</maxDiseaseSeverity>
+        <forceDirectDecay>false</forceDirectDecay>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_StabilizerTrigger">
+        <hostileHediffDefName>MedicalMechanites</hostileHediffDefName>
+        <processingHediffDef>MechaniteStabilizer_Processing_Medical</processingHediffDef>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="MechaniteStabilizer_Primed_Base">
+    <defName>MechaniteStabilizer_Primed_Berserker</defName>
+    <label>mechanite stabilizer (berserker)</label>
+    <description>Reprogramming nanobots are circulating, ready to begin integrating berserker mechanites. If berserker mechanites are detected, the 2-day integration process will begin automatically.\n\nLasts ~60 days if no mechanites are detected.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <linkedDiseaseDefName>BerserkerMechanites</linkedDiseaseDefName>
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.49</maxDiseaseSeverity>
+        <forceDirectDecay>false</forceDirectDecay>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_StabilizerTrigger">
+        <hostileHediffDefName>BerserkerMechanites</hostileHediffDefName>
+        <processingHediffDef>MechaniteStabilizer_Processing_Berserker</processingHediffDef>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="MechaniteStabilizer_Primed_Base">
+    <defName>MechaniteStabilizer_Primed_Trainer</defName>
+    <label>mechanite stabilizer (trainer)</label>
+    <description>Reprogramming nanobots are circulating, ready to begin integrating trainer mechanites. If trainer mechanites are detected, the 2-day integration process will begin automatically.\n\nLasts ~60 days if no mechanites are detected.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <linkedDiseaseDefName>TrainerMechanites</linkedDiseaseDefName>
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.49</maxDiseaseSeverity>
+        <forceDirectDecay>false</forceDirectDecay>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_StabilizerTrigger">
+        <hostileHediffDefName>TrainerMechanites</hostileHediffDefName>
+        <processingHediffDef>MechaniteStabilizer_Processing_Trainer</processingHediffDef>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef Name="MechaniteStabilizer_Processing_Base" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1.0</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <stages>
+      <li>
+        <label>integrating</label>
+        <painOffset>0.1</painOffset>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="MechaniteStabilizer_Processing_Base">
+    <defName>MechaniteStabilizer_Processing_Medical</defName>
+    <label>mechanite integration (medical, processing)</label>
+    <description>The stabilizer is reprogramming medical mechanites at the molecular level. The body is adapting — expect mild discomfort for approximately 2 days. If the process completes while medical mechanites are still present, they will be permanently locked into their beneficial form.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.5</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <linkedDiseaseDefName>MedicalMechanites</linkedDiseaseDefName>
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.49</maxDiseaseSeverity>
+        <forceDirectDecay>false</forceDirectDecay>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_StabilizerProgression">
+        <hostileHediffDefName>MedicalMechanites</hostileHediffDefName>
+        <resultHediffDef>StabilizedMedicalMechanites</resultHediffDef>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="MechaniteStabilizer_Processing_Base">
+    <defName>MechaniteStabilizer_Processing_Berserker</defName>
+    <label>mechanite integration (berserker, processing)</label>
+    <description>The stabilizer is reprogramming berserker mechanites at the molecular level. The body is adapting — expect mild discomfort for approximately 2 days. If the process completes while berserker mechanites are still present, they will be permanently locked into their beneficial form.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.5</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <linkedDiseaseDefName>BerserkerMechanites</linkedDiseaseDefName>
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.49</maxDiseaseSeverity>
+        <forceDirectDecay>false</forceDirectDecay>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_StabilizerProgression">
+        <hostileHediffDefName>BerserkerMechanites</hostileHediffDefName>
+        <resultHediffDef>StabilizedBerserkerMechanites</resultHediffDef>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="MechaniteStabilizer_Processing_Base">
+    <defName>MechaniteStabilizer_Processing_Trainer</defName>
+    <label>mechanite integration (trainer, processing)</label>
+    <description>The stabilizer is reprogramming trainer mechanites at the molecular level. The body is adapting — expect mild discomfort for approximately 2 days. If the process completes while trainer mechanites are still present, they will be permanently locked into their beneficial form.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.5</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <linkedDiseaseDefName>TrainerMechanites</linkedDiseaseDefName>
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.49</maxDiseaseSeverity>
+        <forceDirectDecay>false</forceDirectDecay>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_StabilizerProgression">
+        <hostileHediffDefName>TrainerMechanites</hostileHediffDefName>
+        <resultHediffDef>StabilizedTrainerMechanites</resultHediffDef>
+      </li>
+    </comps>
+  </HediffDef>
+</Defs>

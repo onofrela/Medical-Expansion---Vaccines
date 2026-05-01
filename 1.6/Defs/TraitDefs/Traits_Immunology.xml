@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TraitDef>
+    <defName>AntiVaccinator</defName>
+    <commonality>0.3</commonality>
+    <exclusionTags>
+      <li>Vaccines</li>
+    </exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>anti-vaccinator</label>
+        <description>{PAWN_nameDef} doesn't trust vaccines. {PAWN_pronoun} believes injected substances are harmful, unnatural, or part of a conspiracy. Being vaccinated causes {PAWN_objective} significant psychological distress.</description>
+        <degree>0</degree>
+        <statOffsets>
+          <ImmunityGainSpeed>-0.10</ImmunityGainSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+</Defs>

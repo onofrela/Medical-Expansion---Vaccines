@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef ParentName="RecipeBase_Vaccine_Basic_x5">
+    <defName>Make_Vaccine_BloodRot_x5</defName>
+    <label>make blood rot vaccine x5</label>
+    <description>Produce five blood rot vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making blood rot vaccines in bulk.</jobString>
+    <products><Vaccine_BloodRot>5</Vaccine_BloodRot></products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_Vaccine_Basic_x10">
+    <defName>Make_Vaccine_BloodRot_x10</defName>
+    <label>make blood rot vaccine x10</label>
+    <description>Produce ten blood rot vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making blood rot vaccines in bulk.</jobString>
+    <products><Vaccine_BloodRot>10</Vaccine_BloodRot></products>
+  </RecipeDef>
+</Defs>

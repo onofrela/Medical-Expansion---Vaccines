@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_InfantIllness</defName>
+    <label>infant illness vaccine</label>
+    <description>A vial containing a infant illness vaccine. When administered, it accelerates the pawn's immune response to the infant illness infection. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Basic Immunology.</description>
+    <graphicData>
+      <color>(0.95, 0.81, 0.5, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the infant illness vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the infant illness vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_InfantIllness</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Diseases Overhauled - recipe bases for new research tiers -->
+
+  <RecipeDef Name="RecipeBase_Vaccine_RespiratoryPathogens_DO" ParentName="RecipeBase_Vaccine" Abstract="True">
+    <workAmount>1400</workAmount>
+    <researchPrerequisite>Research_RespiratoryPathogens_DO</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>5</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_AggressiveViral_DO" ParentName="RecipeBase_Vaccine" Abstract="True">
+    <workAmount>1600</workAmount>
+    <researchPrerequisite>Research_AggressiveViral</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>6</Intellectual>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>5</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>Neutroamine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_ViralCarcinogens_DO" ParentName="RecipeBase_Vaccine" Abstract="True">
+    <workAmount>1800</workAmount>
+    <researchPrerequisite>Research_ViralCarcinogens_DO</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>7</Intellectual>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>2</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>5</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>Neutroamine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_ExoticFever_DO" ParentName="RecipeBase_Vaccine" Abstract="True">
+    <workAmount>1600</workAmount>
+    <researchPrerequisite>Research_ExoticFeverPathogens_DO</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>6</Intellectual>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>5</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>Neutroamine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- ===== INDUSTRIAL RECIPES ===== -->
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryPathogens_DO">
+    <defName>Make_Vaccine_DO_Tuberculosis</defName>
+    <label>make tuberculosis vaccine</label>
+    <description>Produce a tuberculosis vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making tuberculosis vaccine.</jobString>
+    <products><Vaccine_DO_Tuberculosis>1</Vaccine_DO_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_AggressiveViral_DO">
+    <defName>Make_Vaccine_DO_KindredDick</defName>
+    <label>make Kindred-Dick vaccine</label>
+    <description>Produce a Kindred-Dick virus vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making Kindred-Dick vaccine.</jobString>
+    <products><Vaccine_DO_KindredDick>1</Vaccine_DO_KindredDick></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ViralCarcinogens_DO">
+    <defName>Make_Vaccine_DO_EpsteinBarr</defName>
+    <label>make Epstein-Barr vaccine</label>
+    <description>Produce an Epstein-Barr virus vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making Epstein-Barr vaccine.</jobString>
+    <products><Vaccine_DO_EpsteinBarr>1</Vaccine_DO_EpsteinBarr></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ViralCarcinogens_DO">
+    <defName>Make_Vaccine_DO_VoightBernstein</defName>
+    <label>make Voight-Bernstein vaccine</label>
+    <description>Produce a Voight-Bernstein disease vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making Voight-Bernstein vaccine.</jobString>
+    <skillRequirements>
+      <Intellectual>6</Intellectual>
+    </skillRequirements>
+    <products><Vaccine_DO_VoightBernstein>1</Vaccine_DO_VoightBernstein></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_Tropical">
+    <defName>Make_Vaccine_DO_HansenKampff</defName>
+    <label>make Hansen-Kampff vaccine</label>
+    <description>Produce a Hansen-Kampff disease (leprosy) vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making Hansen-Kampff vaccine.</jobString>
+    <products><Vaccine_DO_HansenKampff>1</Vaccine_DO_HansenKampff></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ExoticFever_DO">
+    <defName>Make_Vaccine_DO_NewReschianFever</defName>
+    <label>make New Reschian fever vaccine</label>
+    <description>Produce a New Reschian fever vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making New Reschian fever vaccine.</jobString>
+    <products><Vaccine_DO_NewReschianFever>1</Vaccine_DO_NewReschianFever></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ExoticFever_DO">
+    <defName>Make_Vaccine_DO_HepatitisK</defName>
+    <label>make hepatitis K vaccine</label>
+    <description>Produce a hepatitis K vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making hepatitis K vaccine.</jobString>
+    <skillRequirements>
+      <Intellectual>5</Intellectual>
+    </skillRequirements>
+    <products><Vaccine_DO_HepatitisK>1</Vaccine_DO_HepatitisK></products>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_SepsisControl_DO" ParentName="RecipeBase_Vaccine" Abstract="True">
+    <workAmount>1600</workAmount>
+    <researchPrerequisite>Research_SepsisControl_DO</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>6</Intellectual>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>5</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>Neutroamine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_SepsisControl_DO">
+    <defName>Make_Vaccine_DO_Sepsis</defName>
+    <label>make anti-sepsis immunization</label>
+    <description>Produce an anti-sepsis immunization vial. Must be kept frozen after crafting.</description>
+    <jobString>Making anti-sepsis immunization.</jobString>
+    <products><Vaccine_DO_Sepsis>1</Vaccine_DO_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_InflammatoryControl_DO" ParentName="RecipeBase_Vaccine" Abstract="True">
+    <workAmount>1200</workAmount>
+    <researchPrerequisite>Research_InflammatoryControl_DO</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>5</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryPathogens_DO">
+    <defName>Make_Vaccine_DO_CommonCold</defName>
+    <label>make common cold vaccine</label>
+    <description>Produce a common cold vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making common cold vaccine.</jobString>
+    <products><Vaccine_DO_CommonCold>1</Vaccine_DO_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_InflammatoryControl_DO">
+    <defName>Make_Vaccine_DO_Inflammation</defName>
+    <label>make anti-inflammatory prophylactic</label>
+    <description>Produce an anti-inflammatory prophylactic vial. Must be kept frozen after crafting.</description>
+    <jobString>Making anti-inflammatory prophylactic.</jobString>
+    <products><Vaccine_DO_Inflammation>1</Vaccine_DO_Inflammation></products>
+  </RecipeDef>
+
+  <!-- ===== NANO RECIPES ===== -->
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DO_Tuberculosis</defName>
+    <label>make tuberculosis nano-vaccine</label>
+    <description>Synthesize a tuberculosis nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing tuberculosis nano-vaccine.</jobString>
+    <products><NanoVaccine_DO_Tuberculosis>1</NanoVaccine_DO_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DO_KindredDick</defName>
+    <label>make Kindred-Dick nano-vaccine</label>
+    <description>Synthesize a Kindred-Dick virus nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing Kindred-Dick nano-vaccine.</jobString>
+    <products><NanoVaccine_DO_KindredDick>1</NanoVaccine_DO_KindredDick></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DO_EpsteinBarr</defName>
+    <label>make Epstein-Barr nano-vaccine</label>
+    <description>Synthesize an Epstein-Barr virus nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing Epstein-Barr nano-vaccine.</jobString>
+    <products><NanoVaccine_DO_EpsteinBarr>1</NanoVaccine_DO_EpsteinBarr></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DO_VoightBernstein</defName>
+    <label>make Voight-Bernstein nano-vaccine</label>
+    <description>Synthesize a Voight-Bernstein disease nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing Voight-Bernstein nano-vaccine.</jobString>
+    <products><NanoVaccine_DO_VoightBernstein>1</NanoVaccine_DO_VoightBernstein></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DO_HansenKampff</defName>
+    <label>make Hansen-Kampff nano-vaccine</label>
+    <description>Synthesize a Hansen-Kampff disease nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing Hansen-Kampff nano-vaccine.</jobString>
+    <products><NanoVaccine_DO_HansenKampff>1</NanoVaccine_DO_HansenKampff></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DO_NewReschianFever</defName>
+    <label>make New Reschian fever nano-vaccine</label>
+    <description>Synthesize a New Reschian fever nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing New Reschian fever nano-vaccine.</jobString>
+    <products><NanoVaccine_DO_NewReschianFever>1</NanoVaccine_DO_NewReschianFever></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DO_HepatitisK</defName>
+    <label>make hepatitis K nano-vaccine</label>
+    <description>Synthesize a hepatitis K nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing hepatitis K nano-vaccine.</jobString>
+    <products><NanoVaccine_DO_HepatitisK>1</NanoVaccine_DO_HepatitisK></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DO_Sepsis</defName>
+    <label>make sepsis nano-prophylactic</label>
+    <description>Synthesize a sepsis nano-prophylactic using advanced nanobot technology.</description>
+    <jobString>Synthesizing sepsis nano-prophylactic.</jobString>
+    <products><NanoVaccine_DO_Sepsis>1</NanoVaccine_DO_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DO_CommonCold</defName>
+    <label>make common cold nano-vaccine</label>
+    <description>Synthesize a common cold nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing common cold nano-vaccine.</jobString>
+    <products><NanoVaccine_DO_CommonCold>1</NanoVaccine_DO_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DO_Inflammation</defName>
+    <label>make nano anti-inflammatory prophylactic</label>
+    <description>Synthesize an anti-inflammatory nano-prophylactic using advanced nanobot technology.</description>
+    <jobString>Synthesizing nano anti-inflammatory prophylactic.</jobString>
+    <products><NanoVaccine_DO_Inflammation>1</NanoVaccine_DO_Inflammation></products>
+  </RecipeDef>
+
+</Defs>

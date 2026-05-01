@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Diseases Overhauled - bulk recipe bases -->
+
+  <!-- RespiratoryPathogens tier: 1 MedInd, 5 Meat, 2 Neutro -->
+  <RecipeDef Name="RecipeBase_Vaccine_RespiratoryPathogens_DO_x5" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>5600</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_RespiratoryPathogens_DO</researchPrerequisite>
+    <skillRequirements><Intellectual>5</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_RespiratoryPathogens_DO_x10" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>9800</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_RespiratoryPathogens_DO</researchPrerequisite>
+    <skillRequirements><Intellectual>5</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>20</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- AggressiveViral tier: 1 MedInd, 5 Meat, 3 Neutro -->
+  <RecipeDef Name="RecipeBase_Vaccine_AggressiveViral_DO_x5" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>6400</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_AggressiveViral</researchPrerequisite>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_AggressiveViral_DO_x10" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>11200</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_AggressiveViral</researchPrerequisite>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- ViralCarcinogens tier: 2 MedInd, 5 Meat, 3 Neutro -->
+  <RecipeDef Name="RecipeBase_Vaccine_ViralCarcinogens_DO_x5" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>7200</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_ViralCarcinogens_DO</researchPrerequisite>
+    <skillRequirements><Intellectual>7</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_ViralCarcinogens_DO_x10" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>12600</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_ViralCarcinogens_DO</researchPrerequisite>
+    <skillRequirements><Intellectual>7</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>20</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- ExoticFever tier: 1 MedInd, 5 Meat, 3 Neutro -->
+  <RecipeDef Name="RecipeBase_Vaccine_ExoticFever_DO_x5" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>6400</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_ExoticFeverPathogens_DO</researchPrerequisite>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_ExoticFever_DO_x10" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>11200</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_ExoticFeverPathogens_DO</researchPrerequisite>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- SepsisControl tier: 1 MedInd, 5 Meat, 3 Neutro -->
+  <RecipeDef Name="RecipeBase_Vaccine_SepsisControl_DO_x5" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>6400</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_SepsisControl_DO</researchPrerequisite>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_SepsisControl_DO_x10" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>11200</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_SepsisControl_DO</researchPrerequisite>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- InflammatoryControl tier: 1 MedInd, 5 Meat, 2 Neutro -->
+  <RecipeDef Name="RecipeBase_Vaccine_InflammatoryControl_DO_x5" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>4800</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_InflammatoryControl_DO</researchPrerequisite>
+    <skillRequirements><Intellectual>5</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_InflammatoryControl_DO_x10" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>8400</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_InflammatoryControl_DO</researchPrerequisite>
+    <skillRequirements><Intellectual>5</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>20</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- ===== INDUSTRIAL BULK x5 ===== -->
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryPathogens_DO_x5">
+    <defName>Make_Vaccine_DO_Tuberculosis_x5</defName>
+    <label>make tuberculosis vaccine x5</label>
+    <description>Produce five tuberculosis vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making tuberculosis vaccines in bulk.</jobString>
+    <products><Vaccine_DO_Tuberculosis>5</Vaccine_DO_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_AggressiveViral_DO_x5">
+    <defName>Make_Vaccine_DO_KindredDick_x5</defName>
+    <label>make Kindred-Dick vaccine x5</label>
+    <description>Produce five Kindred-Dick virus vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making Kindred-Dick vaccines in bulk.</jobString>
+    <products><Vaccine_DO_KindredDick>5</Vaccine_DO_KindredDick></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ViralCarcinogens_DO_x5">
+    <defName>Make_Vaccine_DO_EpsteinBarr_x5</defName>
+    <label>make Epstein-Barr vaccine x5</label>
+    <description>Produce five Epstein-Barr virus vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making Epstein-Barr vaccines in bulk.</jobString>
+    <products><Vaccine_DO_EpsteinBarr>5</Vaccine_DO_EpsteinBarr></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ViralCarcinogens_DO_x5">
+    <defName>Make_Vaccine_DO_VoightBernstein_x5</defName>
+    <label>make Voight-Bernstein vaccine x5</label>
+    <description>Produce five Voight-Bernstein disease vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making Voight-Bernstein vaccines in bulk.</jobString>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <products><Vaccine_DO_VoightBernstein>5</Vaccine_DO_VoightBernstein></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_Tropical_x5">
+    <defName>Make_Vaccine_DO_HansenKampff_x5</defName>
+    <label>make Hansen-Kampff vaccine x5</label>
+    <description>Produce five Hansen-Kampff disease vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making Hansen-Kampff vaccines in bulk.</jobString>
+    <products><Vaccine_DO_HansenKampff>5</Vaccine_DO_HansenKampff></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ExoticFever_DO_x5">
+    <defName>Make_Vaccine_DO_NewReschianFever_x5</defName>
+    <label>make New Reschian fever vaccine x5</label>
+    <description>Produce five New Reschian fever vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making New Reschian fever vaccines in bulk.</jobString>
+    <products><Vaccine_DO_NewReschianFever>5</Vaccine_DO_NewReschianFever></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ExoticFever_DO_x5">
+    <defName>Make_Vaccine_DO_HepatitisK_x5</defName>
+    <label>make hepatitis K vaccine x5</label>
+    <description>Produce five hepatitis K vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making hepatitis K vaccines in bulk.</jobString>
+    <skillRequirements><Intellectual>5</Intellectual></skillRequirements>
+    <products><Vaccine_DO_HepatitisK>5</Vaccine_DO_HepatitisK></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_SepsisControl_DO_x5">
+    <defName>Make_Vaccine_DO_Sepsis_x5</defName>
+    <label>make anti-sepsis immunization x5</label>
+    <description>Produce five anti-sepsis immunization vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making anti-sepsis immunizations in bulk.</jobString>
+    <products><Vaccine_DO_Sepsis>5</Vaccine_DO_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryPathogens_DO_x5">
+    <defName>Make_Vaccine_DO_CommonCold_x5</defName>
+    <label>make common cold vaccine x5</label>
+    <description>Produce five common cold vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making common cold vaccines in bulk.</jobString>
+    <products><Vaccine_DO_CommonCold>5</Vaccine_DO_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_InflammatoryControl_DO_x5">
+    <defName>Make_Vaccine_DO_Inflammation_x5</defName>
+    <label>make anti-inflammatory prophylactic x5</label>
+    <description>Produce five anti-inflammatory prophylactic vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making anti-inflammatory prophylactics in bulk.</jobString>
+    <products><Vaccine_DO_Inflammation>5</Vaccine_DO_Inflammation></products>
+  </RecipeDef>
+
+  <!-- ===== INDUSTRIAL BULK x10 ===== -->
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryPathogens_DO_x10">
+    <defName>Make_Vaccine_DO_Tuberculosis_x10</defName>
+    <label>make tuberculosis vaccine x10</label>
+    <description>Produce ten tuberculosis vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making tuberculosis vaccines in bulk.</jobString>
+    <products><Vaccine_DO_Tuberculosis>10</Vaccine_DO_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_AggressiveViral_DO_x10">
+    <defName>Make_Vaccine_DO_KindredDick_x10</defName>
+    <label>make Kindred-Dick vaccine x10</label>
+    <description>Produce ten Kindred-Dick virus vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making Kindred-Dick vaccines in bulk.</jobString>
+    <products><Vaccine_DO_KindredDick>10</Vaccine_DO_KindredDick></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ViralCarcinogens_DO_x10">
+    <defName>Make_Vaccine_DO_EpsteinBarr_x10</defName>
+    <label>make Epstein-Barr vaccine x10</label>
+    <description>Produce ten Epstein-Barr virus vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making Epstein-Barr vaccines in bulk.</jobString>
+    <products><Vaccine_DO_EpsteinBarr>10</Vaccine_DO_EpsteinBarr></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ViralCarcinogens_DO_x10">
+    <defName>Make_Vaccine_DO_VoightBernstein_x10</defName>
+    <label>make Voight-Bernstein vaccine x10</label>
+    <description>Produce ten Voight-Bernstein disease vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making Voight-Bernstein vaccines in bulk.</jobString>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <products><Vaccine_DO_VoightBernstein>10</Vaccine_DO_VoightBernstein></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_Tropical_x10">
+    <defName>Make_Vaccine_DO_HansenKampff_x10</defName>
+    <label>make Hansen-Kampff vaccine x10</label>
+    <description>Produce ten Hansen-Kampff disease vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making Hansen-Kampff vaccines in bulk.</jobString>
+    <products><Vaccine_DO_HansenKampff>10</Vaccine_DO_HansenKampff></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ExoticFever_DO_x10">
+    <defName>Make_Vaccine_DO_NewReschianFever_x10</defName>
+    <label>make New Reschian fever vaccine x10</label>
+    <description>Produce ten New Reschian fever vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making New Reschian fever vaccines in bulk.</jobString>
+    <products><Vaccine_DO_NewReschianFever>10</Vaccine_DO_NewReschianFever></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_ExoticFever_DO_x10">
+    <defName>Make_Vaccine_DO_HepatitisK_x10</defName>
+    <label>make hepatitis K vaccine x10</label>
+    <description>Produce ten hepatitis K vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making hepatitis K vaccines in bulk.</jobString>
+    <skillRequirements><Intellectual>5</Intellectual></skillRequirements>
+    <products><Vaccine_DO_HepatitisK>10</Vaccine_DO_HepatitisK></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_SepsisControl_DO_x10">
+    <defName>Make_Vaccine_DO_Sepsis_x10</defName>
+    <label>make anti-sepsis immunization x10</label>
+    <description>Produce ten anti-sepsis immunization vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making anti-sepsis immunizations in bulk.</jobString>
+    <products><Vaccine_DO_Sepsis>10</Vaccine_DO_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryPathogens_DO_x10">
+    <defName>Make_Vaccine_DO_CommonCold_x10</defName>
+    <label>make common cold vaccine x10</label>
+    <description>Produce ten common cold vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making common cold vaccines in bulk.</jobString>
+    <products><Vaccine_DO_CommonCold>10</Vaccine_DO_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_InflammatoryControl_DO_x10">
+    <defName>Make_Vaccine_DO_Inflammation_x10</defName>
+    <label>make anti-inflammatory prophylactic x10</label>
+    <description>Produce ten anti-inflammatory prophylactic vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making anti-inflammatory prophylactics in bulk.</jobString>
+    <products><Vaccine_DO_Inflammation>10</Vaccine_DO_Inflammation></products>
+  </RecipeDef>
+
+  <!-- ===== NANO BULK x5 ===== -->
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DO_Tuberculosis_x5</defName>
+    <label>make tuberculosis nano-vaccine x5</label>
+    <description>Synthesize five tuberculosis nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing tuberculosis nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_Tuberculosis>5</NanoVaccine_DO_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DO_KindredDick_x5</defName>
+    <label>make Kindred-Dick nano-vaccine x5</label>
+    <description>Synthesize five Kindred-Dick virus nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing Kindred-Dick nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_KindredDick>5</NanoVaccine_DO_KindredDick></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DO_EpsteinBarr_x5</defName>
+    <label>make Epstein-Barr nano-vaccine x5</label>
+    <description>Synthesize five Epstein-Barr virus nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing Epstein-Barr nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_EpsteinBarr>5</NanoVaccine_DO_EpsteinBarr></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DO_VoightBernstein_x5</defName>
+    <label>make Voight-Bernstein nano-vaccine x5</label>
+    <description>Synthesize five Voight-Bernstein disease nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing Voight-Bernstein nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_VoightBernstein>5</NanoVaccine_DO_VoightBernstein></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DO_HansenKampff_x5</defName>
+    <label>make Hansen-Kampff nano-vaccine x5</label>
+    <description>Synthesize five Hansen-Kampff disease nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing Hansen-Kampff nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_HansenKampff>5</NanoVaccine_DO_HansenKampff></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DO_NewReschianFever_x5</defName>
+    <label>make New Reschian fever nano-vaccine x5</label>
+    <description>Synthesize five New Reschian fever nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing New Reschian fever nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_NewReschianFever>5</NanoVaccine_DO_NewReschianFever></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DO_HepatitisK_x5</defName>
+    <label>make hepatitis K nano-vaccine x5</label>
+    <description>Synthesize five hepatitis K nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing hepatitis K nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_HepatitisK>5</NanoVaccine_DO_HepatitisK></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DO_Sepsis_x5</defName>
+    <label>make sepsis nano-prophylactic x5</label>
+    <description>Synthesize five sepsis nano-prophylactic vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing sepsis nano-prophylactics in bulk.</jobString>
+    <products><NanoVaccine_DO_Sepsis>5</NanoVaccine_DO_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DO_CommonCold_x5</defName>
+    <label>make common cold nano-vaccine x5</label>
+    <description>Synthesize five common cold nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing common cold nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_CommonCold>5</NanoVaccine_DO_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DO_Inflammation_x5</defName>
+    <label>make nano anti-inflammatory prophylactic x5</label>
+    <description>Synthesize five anti-inflammatory nano-prophylactic vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing nano anti-inflammatory prophylactics in bulk.</jobString>
+    <products><NanoVaccine_DO_Inflammation>5</NanoVaccine_DO_Inflammation></products>
+  </RecipeDef>
+
+  <!-- ===== NANO BULK x10 ===== -->
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DO_Tuberculosis_x10</defName>
+    <label>make tuberculosis nano-vaccine x10</label>
+    <description>Synthesize ten tuberculosis nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing tuberculosis nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_Tuberculosis>10</NanoVaccine_DO_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DO_KindredDick_x10</defName>
+    <label>make Kindred-Dick nano-vaccine x10</label>
+    <description>Synthesize ten Kindred-Dick virus nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing Kindred-Dick nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_KindredDick>10</NanoVaccine_DO_KindredDick></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DO_EpsteinBarr_x10</defName>
+    <label>make Epstein-Barr nano-vaccine x10</label>
+    <description>Synthesize ten Epstein-Barr virus nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing Epstein-Barr nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_EpsteinBarr>10</NanoVaccine_DO_EpsteinBarr></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DO_VoightBernstein_x10</defName>
+    <label>make Voight-Bernstein nano-vaccine x10</label>
+    <description>Synthesize ten Voight-Bernstein disease nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing Voight-Bernstein nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_VoightBernstein>10</NanoVaccine_DO_VoightBernstein></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DO_HansenKampff_x10</defName>
+    <label>make Hansen-Kampff nano-vaccine x10</label>
+    <description>Synthesize ten Hansen-Kampff disease nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing Hansen-Kampff nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_HansenKampff>10</NanoVaccine_DO_HansenKampff></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DO_NewReschianFever_x10</defName>
+    <label>make New Reschian fever nano-vaccine x10</label>
+    <description>Synthesize ten New Reschian fever nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing New Reschian fever nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_NewReschianFever>10</NanoVaccine_DO_NewReschianFever></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DO_HepatitisK_x10</defName>
+    <label>make hepatitis K nano-vaccine x10</label>
+    <description>Synthesize ten hepatitis K nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing hepatitis K nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_HepatitisK>10</NanoVaccine_DO_HepatitisK></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DO_Sepsis_x10</defName>
+    <label>make sepsis nano-prophylactic x10</label>
+    <description>Synthesize ten sepsis nano-prophylactic vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing sepsis nano-prophylactics in bulk.</jobString>
+    <products><NanoVaccine_DO_Sepsis>10</NanoVaccine_DO_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DO_CommonCold_x10</defName>
+    <label>make common cold nano-vaccine x10</label>
+    <description>Synthesize ten common cold nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing common cold nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DO_CommonCold>10</NanoVaccine_DO_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DO_Inflammation_x10</defName>
+    <label>make nano anti-inflammatory prophylactic x10</label>
+    <description>Synthesize ten anti-inflammatory nano-prophylactic vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing nano anti-inflammatory prophylactics in bulk.</jobString>
+    <products><NanoVaccine_DO_Inflammation>10</NanoVaccine_DO_Inflammation></products>
+  </RecipeDef>
+
+</Defs>

@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_FibrousMechanites</defName>
+    <label>nano-shield (fibrous mechanites)</label>
+    <description>A vial of counter-nanobots calibrated to detect and deactivate fibrous mechanites. When administered, the nanobots patrol the pawn's body and rapidly neutralise any fibrous mechanite infestation before it can take hold.\n\nLasts ~120 days (2 years). No cold storage required.\n\nRequires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/NanoVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(0.60, 0.80, 0.90, 1)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>800</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer nano-shield</ingestCommandString>
+      <ingestReportString>administering the fibrous mechanite nano-shield.</ingestReportString>
+      <ingestReportStringEat>administers the fibrous mechanite nano-shield.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_FibrousMechanites</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_SensoryMechanites</defName>
+    <label>nano-shield (sensory mechanites)</label>
+    <description>A vial of counter-nanobots calibrated to detect and deactivate sensory mechanites. When administered, the nanobots patrol the pawn's body and rapidly neutralise any sensory mechanite infestation before it can take hold.\n\nLasts ~120 days (2 years). No cold storage required.\n\nRequires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/NanoVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(0.75, 0.65, 0.90, 1)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>800</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer nano-shield</ingestCommandString>
+      <ingestReportString>administering the sensory mechanite nano-shield.</ingestReportString>
+      <ingestReportStringEat>administers the sensory mechanite nano-shield.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_SensoryMechanites</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoNeutralizer_FibrousMechanites</defName>
+    <label>mechanite neutraliser (fibrous)</label>
+    <description>A vial of hostile-mechanite disruptors. When injected into an infected pawn, the disruptors immediately attack fibrous mechanites at the molecular level, dismantling the infestation within hours. Does not provide lasting protection.\n\nNo cold storage required.\n\nRequires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/MechaniteVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(0.30, 0.85, 0.65, 1)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>700</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer mechanite neutraliser</ingestCommandString>
+      <ingestReportString>administering the fibrous mechanite neutraliser.</ingestReportString>
+      <ingestReportStringEat>administers the fibrous mechanite neutraliser.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>NanoNeutralizer_FibrousMechanites_Effect</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoNeutralizer_SensoryMechanites</defName>
+    <label>mechanite neutraliser (sensory)</label>
+    <description>A vial of hostile-mechanite disruptors. When injected into an infected pawn, the disruptors immediately attack sensory mechanites at the molecular level, dismantling the infestation within hours. Does not provide lasting protection.\n\nNo cold storage required.\n\nRequires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/MechaniteVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(0.55, 0.35, 0.85, 1)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>700</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer mechanite neutraliser</ingestCommandString>
+      <ingestReportString>administering the sensory mechanite neutraliser.</ingestReportString>
+      <ingestReportStringEat>administers the sensory mechanite neutraliser.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>NanoNeutralizer_SensoryMechanites_Effect</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_Mechanites</defName>
+    <label>archo-trojan (mechanite override)</label>
+    <description>An archotech-engineered vial containing a broad-spectrum mechanite override payload. When administered, it installs permanent scanners in the pawn's body calibrated for both fibrous and sensory mechanites. The moment either strain is detected, the scanner neutralises the infection instantly and reprograms the mechanites into beneficial enhancements.\n\nIf the pawn is already infected, any active infections are cleared on administration. Results in permanent enhanced movement, manipulation, sight and hearing — with no pain.\n\nCannot be crafted — must be obtained from exotic traders or as a rare reward.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/ArchoTrojan</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>6000</MarketValue>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer archo-trojan</ingestCommandString>
+      <ingestReportString>administering the mechanite override archo-trojan.</ingestReportString>
+      <ingestReportStringEat>administers the mechanite override archo-trojan.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_MechaniteJailbreak">
+          <hostileHediffDefName>FibrousMechanites</hostileHediffDefName>
+          <beneficialHediffDef>MechaniteIntegration_Fibrous</beneficialHediffDef>
+          <watcherHediffDef>ArchoTrojan_Fibrous</watcherHediffDef>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_MechaniteJailbreak">
+          <hostileHediffDefName>SensoryMechanites</hostileHediffDefName>
+          <beneficialHediffDef>MechaniteIntegration_Sensory</beneficialHediffDef>
+          <watcherHediffDef>ArchoTrojan_Sensory</watcherHediffDef>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

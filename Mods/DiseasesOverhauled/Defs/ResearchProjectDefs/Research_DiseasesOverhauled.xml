@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Diseases Overhauled compatibility: new research nodes -->
+
+  <ResearchProjectDef>
+    <defName>Research_RespiratoryPathogens_DO</defName>
+    <label>respiratory pathogens</label>
+    <description>Study airborne and droplet-transmitted pathogens affecting the respiratory tract. Develop vaccines against tuberculosis, a slow-burning but lethal lung disease, and the common cold — a self-limiting but debilitating viral infection. Unlocks tuberculosis and common cold vaccines.</description>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_BasicImmunology</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+    <researchViewY>1</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Research_ViralCarcinogens_DO</defName>
+    <label>viral carcinogens</label>
+    <description>Investigate latent oncogenic viruses — pathogens that remain dormant in the body before triggering tumors and cancerous growths. Develop preventive vaccines against the Epstein-Barr virus and Voight-Bernstein disease. Unlocks Epstein-Barr and Voight-Bernstein vaccines.</description>
+    <baseCost>1800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_AggressiveViral</li>
+    </prerequisites>
+    <researchViewX>5</researchViewX>
+    <researchViewY>1</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Research_ExoticFeverPathogens_DO</defName>
+    <label>exotic fever pathogens</label>
+    <description>Catalog and neutralize rare fever-inducing pathogens found beyond colonized space. Study the New Reschian fever — which degrades the nervous system and accelerates aging — and hepatitis K, a hepatic infection common in tropical fringeworlds. Unlocks New Reschian fever and hepatitis K vaccines.</description>
+    <baseCost>1600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_TropicalPathogens</li>
+    </prerequisites>
+    <researchViewX>5</researchViewX>
+    <researchViewY>5</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+
+
+  <ResearchProjectDef>
+    <defName>Research_InflammatoryControl_DO</defName>
+    <label>inflammatory control</label>
+    <description>Develop a prophylactic serum that primes the body's immune defenses against inflammatory response. Inflammation can cascade from many disease types into sepsis or permanent organ damage — preventing it early is critical for colony survival. Unlocks anti-inflammatory prophylactic.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_BasicImmunology</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+    <researchViewY>3</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Research_SepsisControl_DO</defName>
+    <label>sepsis control</label>
+    <description>Develop a prophylactic immunization that primes the body's defenses against systemic blood poisoning. When administered before onset, the immune system can prevent sepsis from establishing and causing organ damage or necrosis. Unlocks anti-sepsis immunization.</description>
+    <baseCost>1600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_InflammatoryControl_DO</li>
+    </prerequisites>
+    <researchViewX>5</researchViewX>
+    <researchViewY>3</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+
+</Defs>

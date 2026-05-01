@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef ParentName="RecipeBase_MechaniteShield">
+    <defName>Make_NanoVaccine_MetalhorrorImplant</defName>
+    <label>make metalhorror implant nano-vaccine</label>
+    <description>Synthesise a nano-vaccine vial containing counter-nanobots calibrated to detect and dismantle a gestating metalhorror implant.</description>
+    <jobString>Synthesizing metalhorror implant nano-vaccine.</jobString>
+    <products>
+      <NanoVaccine_MetalhorrorImplant>1</NanoVaccine_MetalhorrorImplant>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_MechaniteNeutralizer">
+    <defName>Make_NanoNeutralizer_MetalhorrorImplant</defName>
+    <label>make metalhorror implant mechanite neutraliser</label>
+    <description>Synthesise a vial of hostile-mechanite disruptors that rapidly degrade and eliminate a gestating metalhorror implant within hours of administration.</description>
+    <jobString>Synthesizing metalhorror implant mechanite neutraliser.</jobString>
+    <products>
+      <NanoNeutralizer_MetalhorrorImplant>1</NanoNeutralizer_MetalhorrorImplant>
+    </products>
+  </RecipeDef>
+</Defs>

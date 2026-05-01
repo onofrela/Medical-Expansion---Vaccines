@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="VaccineBase_Root" Abstract="True">
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <selectable>true</selectable>
+    <stackLimit>10</stackLimit>
+    <useHitPoints>true</useHitPoints>
+    <alwaysHaulable>true</alwaysHaulable>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_Drug">
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>0</existingAddictionSeverityOffset>
+        <isCombatEnhancingDrug>false</isCombatEnhancingDrug>
+      </li>
+    </comps>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <maxNumToIngestAtOnce>1</maxNumToIngestAtOnce>
+    </ingestible>
+  </ThingDef>
+  <ThingDef Name="VaccineBase_WithQuality" ParentName="VaccineBase_Root" Abstract="True">
+    <comps>
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+      <li Class="MedicalExpansionVaccines.CompProperties_VaccineInfo">
+        <severityPerDay>0.01</severityPerDay>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef Name="VaccineBase_NeedsCold" ParentName="VaccineBase_WithQuality" Abstract="True">
+    <techLevel>Industrial</techLevel>
+    <tickerType>Rare</tickerType>
+    <graphicData>
+      <texPath>Things/Item/Health/Vaccine_Base</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Mass>0.03</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>30</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+      <li Class="CompProperties_TemperatureRuinable">
+        <minSafeTemperature>-40</minSafeTemperature>
+        <maxSafeTemperature>0</maxSafeTemperature>
+        <progressPerDegreePerTick>0.000002</progressPerDegreePerTick>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef Name="VaccineVialBase" ParentName="VaccineBase_NeedsCold" Abstract="True">
+    <statBases>
+      <MarketValue>80</MarketValue>
+    </statBases>
+    <thingCategories>
+      <li>MEV_VaccinesIndustrial</li>
+    </thingCategories>
+    <ingestible>
+      <ingestCommandString>Administer vaccine</ingestCommandString>
+      <ingestReportString>administering a vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the vaccine.</ingestReportStringEat>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_Flu</defName>
+    <label>flu vaccine</label>
+    <description>A vial containing an influenza vaccine. When administered, it accelerates the pawn's immune response to flu. Lasts ~60 days (1 year). Must be kept below freezing or it will degrade.\n\nRequires research: Basic Immunology.</description>
+    <graphicData>
+      <color>(0.95, 0.78, 0.10, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the flu vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the flu vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_Flu</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_Plague</defName>
+    <label>plague vaccine</label>
+    <description>A vial containing a plague vaccine. When administered, it accelerates the pawn's immune response to plague. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Basic Immunology.</description>
+    <graphicData>
+      <color>(0.63, 0.36, 0.49, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the plague vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the plague vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_Plague</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_Malaria</defName>
+    <label>malaria vaccine</label>
+    <description>A vial containing a malaria vaccine. When administered, it accelerates the pawn's immune response to malaria. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Tropical Pathogens.</description>
+    <graphicData>
+      <color>(0.65, 0.47, 0.38, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the malaria vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the malaria vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_Malaria</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_SleepingSickness</defName>
+    <label>sleeping sickness vaccine</label>
+    <description>A vial containing a sleeping sickness vaccine. When administered, it accelerates the pawn's immune response to sleeping sickness. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Tropical Pathogens.</description>
+    <graphicData>
+      <color>(0.09, 0.66, 0.47, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the sleeping sickness vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the sleeping sickness vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_SleepingSickness</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_Scaria</defName>
+    <label>scaria vaccine</label>
+    <description>A vial containing a scaria vaccine. When administered, it accelerates the pawn's immune response to scaria. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Aggressive Viral Pathogens.</description>
+    <graphicData>
+      <color>(0.71, 0.18, 0.24, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the scaria vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the scaria vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_Scaria</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_Infection</defName>
+    <label>infection vaccine</label>
+    <description>A vial containing a wound infection vaccine. When administered, it accelerates the pawn's immune response to wound infections. Lasts ~60 days (1 year). Must be kept below freezing or it will degrade.\n\nRequires research: Basic Immunology.</description>
+    <graphicData>
+      <color>(0.54, 0.63, 0.36, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the infection vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the infection vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_Infection</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_GutWorms</defName>
+    <label>gut worms vaccine</label>
+    <description>A vial containing a gut worms vaccine. When administered, it accelerates the pawn's immune response to intestinal parasites. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Tropical Pathogens.</description>
+    <graphicData>
+      <color>(0.42, 0.58, 0.20, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the gut worms vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the gut worms vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_GutWorms</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_LungRot</defName>
+    <label>lung rot vaccine</label>
+    <description>A vial containing a lung rot vaccine. When administered, it accelerates the pawn's immune response to the lung rot infection. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Tropical Pathogens.</description>
+    <graphicData>
+      <color>(0.58, 0.38, 0.18, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the lung rot vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the lung rot vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_LungRot</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef Name="VaccinatedBase" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1.0</initialSeverity>
+    <maxSeverity>2.0</maxSeverity>
+    <stages>
+      <li>
+        <label>active</label>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef Name="VaccinatedBase_WithComps" ParentName="VaccinatedBase" Abstract="True">
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef Name="NanoVaccinatedBase" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1.0</initialSeverity>
+    <maxSeverity>2.0</maxSeverity>
+    <stages>
+      <li>
+        <label>active</label>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef Name="NanoVaccinatedBase_WithComps" ParentName="NanoVaccinatedBase" Abstract="True">
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef Name="AnimalVaccinatedBase" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1.0</initialSeverity>
+    <maxSeverity>2.0</maxSeverity>
+    <stages>
+      <li>
+        <label>active</label>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>8.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.5</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="VaccinatedBase">
+    <defName>Vaccinated_Flu</defName>
+    <label>vaccinated (flu)</label>
+    <description>This pawn has been vaccinated against influenza. Their immune system will combat the flu virus significantly faster than normal.</description>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_Plague</defName>
+    <label>vaccinated (plague)</label>
+    <description>This pawn has been vaccinated against the plague. Their immune system will combat the bacterial infection significantly faster than normal.</description>
+  </HediffDef>
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_Malaria</defName>
+    <label>vaccinated (malaria)</label>
+    <description>This pawn has been vaccinated against malaria. Their immune system will combat the mosquito-borne parasite significantly faster than normal.</description>
+  </HediffDef>
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_SleepingSickness</defName>
+    <label>vaccinated (sleeping sickness)</label>
+    <description>This pawn has been vaccinated against sleeping sickness. Their immune system will combat the insect-borne parasite significantly faster than normal.</description>
+  </HediffDef>
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_Scaria</defName>
+    <label>vaccinated (scaria)</label>
+    <description>This pawn has been vaccinated against scaria. Their immune system will combat the scaria virus significantly faster than normal.</description>
+  </HediffDef>
+  <HediffDef ParentName="VaccinatedBase">
+    <defName>Vaccinated_Infection</defName>
+    <label>vaccinated (infection)</label>
+    <description>This pawn has been vaccinated against wound infections. Their immune system will combat bacterial wound infections significantly faster than normal.</description>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>WoundInfection</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_GutWorms</defName>
+    <label>vaccinated (gut worms)</label>
+    <description>This pawn has been vaccinated against gut worms. Their immune system will combat the intestinal parasites significantly faster than normal.</description>
+  </HediffDef>
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_LungRot</defName>
+    <label>vaccinated (lung rot)</label>
+    <description>This pawn has been vaccinated against lung rot. Their immune system will combat the lung infection significantly faster than normal.</description>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase">
+    <defName>NanoVaccinated_Flu</defName>
+    <label>nano-vaccinated (flu)</label>
+    <description>This pawn has been treated with a nano-vaccine against influenza. Engineered nanobots provide near-instant immune response to the flu virus.</description>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_Plague</defName>
+    <label>nano-vaccinated (plague)</label>
+    <description>This pawn has been treated with a nano-vaccine against the plague. Engineered nanobots provide near-instant immune response to the bacterial infection.</description>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_Malaria</defName>
+    <label>nano-vaccinated (malaria)</label>
+    <description>This pawn has been treated with a nano-vaccine against malaria. Engineered nanobots provide near-instant immune response to the mosquito-borne parasite.</description>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_SleepingSickness</defName>
+    <label>nano-vaccinated (sleeping sickness)</label>
+    <description>This pawn has been treated with a nano-vaccine against sleeping sickness. Engineered nanobots provide near-instant immune response to the insect-borne parasite.</description>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_Scaria</defName>
+    <label>nano-vaccinated (scaria)</label>
+    <description>This pawn has been treated with a nano-vaccine against scaria. Engineered nanobots provide near-instant immune response to the scaria virus.</description>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase">
+    <defName>NanoVaccinated_Infection</defName>
+    <label>nano-vaccinated (infection)</label>
+    <description>This pawn has been treated with a nano-vaccine against wound infections. Engineered nanobots provide near-instant immune response to bacterial wound infections.</description>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>WoundInfection</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_GutWorms</defName>
+    <label>nano-vaccinated (gut worms)</label>
+    <description>This pawn has been treated with a nano-vaccine against gut worms. Engineered nanobots provide near-instant immune response to the intestinal parasites.</description>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_LungRot</defName>
+    <label>nano-vaccinated (lung rot)</label>
+    <description>This pawn has been treated with a nano-vaccine against lung rot. Engineered nanobots provide near-instant immune response to the lung infection.</description>
+  </HediffDef>
+  <HediffDef ParentName="AnimalVaccinatedBase">
+    <defName>AnimalVaccinated_Scaria</defName>
+    <label>vaccinated against scaria</label>
+    <description>This animal has been vaccinated against scaria. Its immune system will fight off the scaria virus significantly faster, preventing the berserk frenzy state.</description>
+  </HediffDef>
+  <HediffDef ParentName="AnimalVaccinatedBase">
+    <defName>AnimalVaccinated_Plague</defName>
+    <label>vaccinated against plague</label>
+    <description>This animal has been vaccinated against the plague. Its immune system will combat the deadly bacterial infection significantly faster than normal.</description>
+  </HediffDef>
+  <HediffDef ParentName="AnimalVaccinatedBase">
+    <defName>AnimalVaccinated_Flu</defName>
+    <label>vaccinated against flu</label>
+    <description>This animal has been vaccinated against influenza. Its immune system will combat the flu virus significantly faster than normal.</description>
+  </HediffDef>
+</Defs>

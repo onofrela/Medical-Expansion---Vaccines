@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoNeutralizer_MetalhorrorImplant</defName>
+    <label>mechanite neutraliser (metalhorror implant)</label>
+    <description>A vial of hostile-mechanite disruptors calibrated for gestating metalhorror implants. When administered to an infected pawn, it causes a brief disease-like backlash with only minor pain and a slight consciousness penalty while the disruptors burn themselves out. The effect clears on its own in about 8 hours.\n\nNo cold storage required.\n\nRequires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/MechaniteVaccine</texPath>
+      <color>(0.27, 0.11, 0.11, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestCommandString>Administer mechanite neutraliser</ingestCommandString>
+      <ingestReportString>administering the metalhorror implant mechanite neutraliser.</ingestReportString>
+      <ingestReportStringEat>administers the metalhorror implant mechanite neutraliser.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_MechaniteJailbreak">
+          <watcherHediffDef>NanoNeutralizerWatcher_MetalhorrorImplant</watcherHediffDef>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

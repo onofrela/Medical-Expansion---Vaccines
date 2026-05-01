@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- When both Diseases Overhauled and Diseases+ are active, extend DO vaccines to also cover DP disease defNames. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>DimonSever000.DiseasesPlus.Specific</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <!-- ===== TUBERCULOSIS: DO vaccine also covers DimonSever000_Tuberculosis ===== -->
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/HediffDef[defName="Vaccinated_DO_Tuberculosis"]/comps</xpath>
+          <value>
+            <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+              <immunityBoostFactor>5.0</immunityBoostFactor>
+              <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+              <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+              <linkedDiseaseDefName>DimonSever000_Tuberculosis</linkedDiseaseDefName>
+            </li>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/HediffDef[defName="NanoVaccinated_DO_Tuberculosis"]/comps</xpath>
+          <value>
+            <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+              <immunityBoostFactor>999.0</immunityBoostFactor>
+              <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+              <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+              <linkedDiseaseDefName>DimonSever000_Tuberculosis</linkedDiseaseDefName>
+              <forceDirectDecay>true</forceDirectDecay>
+            </li>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/HediffDef[defName="ArchoVaccinated_DO_Tuberculosis"]/comps</xpath>
+          <value>
+            <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+              <immunityBoostFactor>999.0</immunityBoostFactor>
+              <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+              <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+              <linkedDiseaseDefName>DimonSever000_Tuberculosis</linkedDiseaseDefName>
+              <forceDirectDecay>true</forceDirectDecay>
+            </li>
+          </value>
+        </li>
+
+        <!-- ===== COMMON COLD: DO vaccine also covers DimonSever000_CommonCold ===== -->
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/HediffDef[defName="Vaccinated_DO_CommonCold"]/comps</xpath>
+          <value>
+            <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+              <immunityBoostFactor>5.0</immunityBoostFactor>
+              <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+              <forceDirectDecay>true</forceDirectDecay>
+              <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+              <linkedDiseaseDefName>DimonSever000_CommonCold</linkedDiseaseDefName>
+            </li>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/HediffDef[defName="NanoVaccinated_DO_CommonCold"]/comps</xpath>
+          <value>
+            <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+              <immunityBoostFactor>999.0</immunityBoostFactor>
+              <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+              <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+              <linkedDiseaseDefName>DimonSever000_CommonCold</linkedDiseaseDefName>
+              <forceDirectDecay>true</forceDirectDecay>
+            </li>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/HediffDef[defName="ArchoVaccinated_DO_CommonCold"]/comps</xpath>
+          <value>
+            <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+              <immunityBoostFactor>999.0</immunityBoostFactor>
+              <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+              <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+              <linkedDiseaseDefName>DimonSever000_CommonCold</linkedDiseaseDefName>
+              <forceDirectDecay>true</forceDirectDecay>
+            </li>
+          </value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>

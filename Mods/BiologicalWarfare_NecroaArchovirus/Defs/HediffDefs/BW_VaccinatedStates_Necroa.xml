@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_Necroa</defName>
+    <label>vaccinated (necroa)</label>
+    <description>This pawn has been vaccinated against the necroa archovirus. Their immune system will build resistance faster, limiting the infection to 50% severity. Lasts ~120 days (2 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>USH_Necroa</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_Necroa</defName>
+    <label>nano-vaccinated (necroa)</label>
+    <description>This pawn has been treated with a nano-vaccine against the necroa archovirus. Engineered nanobots provide near-instant suppression of the archoviral infection. Lasts ~120 days (2 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>USH_Necroa</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_Necroa</defName>
+    <label>archo-vaccinated (necroa)</label>
+    <description>This pawn has been permanently vaccinated against the necroa archovirus by archotech nanotech. Their immune system will eliminate the archoviral infection instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>USH_Necroa</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+</Defs>

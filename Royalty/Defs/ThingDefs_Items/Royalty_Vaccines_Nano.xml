@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_BloodRot</defName>
+    <label>nano-vaccine (blood rot)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the blood rot pathogen. When administered, provides near-instant immune response to blood rot. Lasts ~120 days (2 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.52, 0.14, 0.09, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the blood rot nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the blood rot nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_BloodRot</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef Name="RecipeBase_MechaniteVaccine" Abstract="True">
+    <workSkill>Intellectual</workSkill>
+    <workSkillLearnFactor>0.3</workSkillLearnFactor>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Drug</soundWorking>
+    <researchPrerequisite>Research_MechaniteBiology</researchPrerequisite>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>VaccineLab</li>
+    </recipeUsers>
+  </RecipeDef>
+  <RecipeDef Name="RecipeBase_MechaniteShield" ParentName="RecipeBase_MechaniteVaccine" Abstract="True">
+    <workAmount>3000</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>30</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <skillRequirements>
+      <Intellectual>7</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef Name="RecipeBase_MechaniteNeutralizer" ParentName="RecipeBase_MechaniteVaccine" Abstract="True">
+    <workAmount>4500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineUltratech</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineUltratech</li>
+        <li>Plasteel</li>
+        <li>ComponentSpacer</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <skillRequirements>
+      <Intellectual>9</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_MechaniteShield">
+    <defName>Make_NanoVaccine_FibrousMechanites</defName>
+    <label>make fibrous mechanites nano-shield</label>
+    <description>Synthesise a nano-shield vial containing counter-nanobots calibrated to detect and deactivate fibrous mechanites.</description>
+    <jobString>Synthesizing fibrous mechanite nano-shield.</jobString>
+    <products>
+      <NanoVaccine_FibrousMechanites>1</NanoVaccine_FibrousMechanites>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_MechaniteShield">
+    <defName>Make_NanoVaccine_SensoryMechanites</defName>
+    <label>make sensory mechanites nano-shield</label>
+    <description>Synthesise a nano-shield vial containing counter-nanobots calibrated to detect and deactivate sensory mechanites.</description>
+    <jobString>Synthesizing sensory mechanite nano-shield.</jobString>
+    <products>
+      <NanoVaccine_SensoryMechanites>1</NanoVaccine_SensoryMechanites>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_MechaniteNeutralizer">
+    <defName>Make_NanoNeutralizer_FibrousMechanites</defName>
+    <label>make fibrous mechanite neutraliser</label>
+    <description>Synthesise a vial of hostile-mechanite disruptors that rapidly degrade and eliminate an active fibrous mechanite infestation within hours of administration.</description>
+    <jobString>Synthesizing fibrous mechanite neutraliser.</jobString>
+    <products>
+      <NanoNeutralizer_FibrousMechanites>1</NanoNeutralizer_FibrousMechanites>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_MechaniteNeutralizer">
+    <defName>Make_NanoNeutralizer_SensoryMechanites</defName>
+    <label>make sensory mechanite neutraliser</label>
+    <description>Synthesise a vial of hostile-mechanite disruptors that rapidly degrade and eliminate an an active sensory mechanite infestation within hours of administration.</description>
+    <jobString>Synthesizing sensory mechanite neutraliser.</jobString>
+    <products>
+      <NanoNeutralizer_SensoryMechanites>1</NanoNeutralizer_SensoryMechanites>
+    </products>
+  </RecipeDef>
+</Defs>

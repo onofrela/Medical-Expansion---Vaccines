@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PreceptDef>
+    <defName>VaccinePolicy_Required</defName>
+    <issue>VaccinePolicy</issue>
+    <label>required</label>
+    <description>Vaccines are a community obligation. Every member must be vaccinated to protect the collective. The unvaccinated are a liability and a disgrace.</description>
+    <impact>High</impact>
+    <displayOrderInIssue>0</displayOrderInIssue>
+    <defaultSelectionWeight>0</defaultSelectionWeight>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>VaccinePolicy_Required_Vaccinated</thought>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>VaccinePolicy_Required_Unvaccinated</thought>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>VaccinePolicy_Required_ColonyUnvaccinated</thought>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>VaccinePolicy_Required_Social</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+  <PreceptDef>
+    <defName>VaccinePolicy_Accepted</defName>
+    <issue>VaccinePolicy</issue>
+    <label>accepted</label>
+    <description>Vaccines are good for your health. Better safe than sorry, a vaccinated colony is a healthy colony.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>1</displayOrderInIssue>
+    <defaultSelectionWeight>0</defaultSelectionWeight>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>VaccinePolicy_Accepted_Vaccinated</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+  <PreceptDef>
+    <defName>VaccinePolicy_Neutral</defName>
+    <issue>VaccinePolicy</issue>
+    <label>indifferent</label>
+    <description>Vaccines exist and prevent disease. No strong feelings either way.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>2</displayOrderInIssue>
+    <defaultSelectionWeight>1</defaultSelectionWeight>
+  </PreceptDef>
+  <PreceptDef>
+    <defName>VaccinePolicy_Disapproved</defName>
+    <issue>VaccinePolicy</issue>
+    <label>disapproved</label>
+    <description>There is something uncomfortable about injecting foreign substances into the body. Vaccines are "tolerated" but not welcomed in our body.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>3</displayOrderInIssue>
+    <defaultSelectionWeight>0</defaultSelectionWeight>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>VaccinePolicy_Disapproved_Vaccinated</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+  <PreceptDef>
+    <defName>VaccinePolicy_Prohibited</defName>
+    <issue>VaccinePolicy</issue>
+    <label>prohibited</label>
+    <description>Vaccines are an aberration. A government control system designed to infiltrate the body. They must be forbidden among our people. Those who submit to them are sheeps.</description>
+    <impact>High</impact>
+    <displayOrderInIssue>4</displayOrderInIssue>
+    <defaultSelectionWeight>0</defaultSelectionWeight>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>VaccinePolicy_Prohibited_Vaccinated</thought>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>VaccinePolicy_Prohibited_ColonyVaccinated</thought>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>VaccinePolicy_Prohibited_Social</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+</Defs>

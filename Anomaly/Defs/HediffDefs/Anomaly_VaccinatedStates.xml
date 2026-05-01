@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>NanoShieldWatcher_MetalhorrorImplant</defName>
+    <label>nano shield (metalhorror implant)</label>
+    <description>A dormant mechanite shield patrols this pawn's body, scanning for a gestating metalhorror implant. If one is detected, the shield immediately attacks it before emergence. Residual disruptors continue patrolling, providing protection for ~120 days.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1.0</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <stages>
+      <li>
+        <label>dormant</label>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_ArchoTrojanWatcher">
+        <hostileHediffDefName>MetalhorrorImplant</hostileHediffDefName>
+        <beneficialHediffDef>NanoVaccine_MetalhorrorImplant_Disease</beneficialHediffDef>
+        <removeSelfOnActivation>false</removeSelfOnActivation>
+        <activationLetterLabelKey>MEV_MetalhorrorNanoShieldActivatedLabel</activationLetterLabelKey>
+        <activationLetterDescKey>MEV_MetalhorrorNanoShieldActivatedDesc</activationLetterDescKey>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>NanoNeutralizerWatcher_MetalhorrorImplant</defName>
+    <label>mechanite neutraliser watcher (metalhorror implant)</label>
+    <description>A dormant disruptor watcher patrols this pawn's body, scanning for a gestating metalhorror implant. If one is detected, it releases a brief hostile burst to tear the implant apart. Residual disruptors continue patrolling, providing protection for ~120 days.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1.0</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <stages>
+      <li>
+        <label>dormant</label>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_ArchoTrojanWatcher">
+        <hostileHediffDefName>MetalhorrorImplant</hostileHediffDefName>
+        <beneficialHediffDef>NanoNeutralizer_MetalhorrorImplant</beneficialHediffDef>
+        <removeSelfOnActivation>false</removeSelfOnActivation>
+        <activationLetterLabelKey>MEV_MetalhorrorNanoNeutralizerActivatedLabel</activationLetterLabelKey>
+        <activationLetterDescKey>MEV_MetalhorrorNanoNeutralizerActivatedDesc</activationLetterDescKey>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>NanoVaccine_MetalhorrorImplant_Disease</defName>
+    <label>nano-vaccine adaptation syndrome</label>
+    <description>This pawn is undergoing an aggressive mechanite adaptation cycle after receiving a metalhorror nano-vaccine. The treatment must be tended regularly while the mechanites stabilize. In advanced stages, consciousness can collapse and the patient may die if stabilization fails.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <makesSickThought>true</makesSickThought>
+    <initialSeverity>0.008</initialSeverity>
+    <lethalSeverity>1.0</lethalSeverity>
+    <tendable>true</tendable>
+    <stages>
+      <li>
+        <label>stabilizing</label>
+      </li>
+      <li>
+        <minSeverity>0.45</minSeverity>
+        <label>destabilizing</label>
+        <painOffset>0.03</painOffset>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.08</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.75</minSeverity>
+        <label>critical overload</label>
+        <lifeThreatening>true</lifeThreatening>
+        <painOffset>0.06</painOffset>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.1</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_TendDuration">
+        <baseTendDurationHours>12</baseTendDurationHours>
+        <severityPerDayTended>-0.09</severityPerDayTended>
+      </li>
+      <li Class="HediffCompProperties_Immunizable">
+        <severityPerDayNotImmune>0.30</severityPerDayNotImmune>
+        <immunityPerDaySick>0.22</immunityPerDaySick>
+        <severityPerDayImmune>-0.65</severityPerDayImmune>
+        <immunityPerDayNotSick>-0.06</immunityPerDayNotSick>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.02</severityPerDay>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>3.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.25</maxDiseaseSeverity>
+        <nonImmunityTickMultiplier>1.0</nonImmunityTickMultiplier>
+        <linkedDiseaseDefName>MetalhorrorImplant</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_MetalhorrorEmerge">
+        <triggerAtSeverity>0.99</triggerAtSeverity>
+        <emergenceLetterLabelKey>MEV_MetalhorrorNanoVaccineFailedLabel</emergenceLetterLabelKey>
+        <emergenceLetterDescKey>MEV_MetalhorrorNanoVaccineFailedDesc</emergenceLetterDescKey>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>NanoNeutralizer_MetalhorrorImplant</defName>
+    <label>mechanite neutraliser backlash</label>
+    <description>This pawn is hosting a short-lived burst of hostile disruptor mechanites intended to tear apart a metalhorror implant. The effect is uncomfortable, causes slight pain and mild cognitive dulling, and burns out on its own after several hours.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <initialSeverity>1.0</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <stages>
+      <li>
+        <label>active</label>
+        <painOffset>0.02</painOffset>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.10</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-3.0</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>1.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>500.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.001</maxDiseaseSeverity>
+        <nonImmunityTickMultiplier>1.0</nonImmunityTickMultiplier>
+        <linkedDiseaseDefName>MetalhorrorImplant</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+</Defs>

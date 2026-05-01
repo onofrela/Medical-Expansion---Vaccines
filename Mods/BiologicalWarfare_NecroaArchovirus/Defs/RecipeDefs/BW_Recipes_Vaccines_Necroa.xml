@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef ParentName="RecipeBase_Vaccine">
+    <defName>Make_Vaccine_Necroa</defName>
+    <label>make necroa vaccine</label>
+    <description>Produce a necroa vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making necroa vaccine.</jobString>
+    <workAmount>1600</workAmount>
+    <researchPrerequisite>Research_AggressiveViral</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>6</Intellectual>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>USH_NecroaPathogen</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>Neutroamine</li>
+        <li>USH_NecroaPathogen</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <Vaccine_Necroa>1</Vaccine_Necroa>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_VaccineBulk">
+    <defName>Make_Vaccine_Necroa_x5</defName>
+    <label>make necroa vaccine x5</label>
+    <description>Produce five necroa vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making necroa vaccines in bulk.</jobString>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <workAmount>6400</workAmount>
+    <researchPrerequisite>Research_AggressiveViral</researchPrerequisite>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>USH_NecroaPathogen</li></thingDefs></filter><count>50</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>Neutroamine</li>
+        <li>USH_NecroaPathogen</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products><Vaccine_Necroa>5</Vaccine_Necroa></products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_VaccineBulk">
+    <defName>Make_Vaccine_Necroa_x10</defName>
+    <label>make necroa vaccine x10</label>
+    <description>Produce ten necroa vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making necroa vaccines in bulk.</jobString>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <workAmount>11200</workAmount>
+    <researchPrerequisite>Research_AggressiveViral</researchPrerequisite>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>30</count></li>
+      <li><filter><thingDefs><li>USH_NecroaPathogen</li></thingDefs></filter><count>100</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>Neutroamine</li>
+        <li>USH_NecroaPathogen</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products><Vaccine_Necroa>10</Vaccine_Necroa></products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_Necroa</defName>
+    <label>make necroa nano-vaccine</label>
+    <description>Synthesize a necroa nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing necroa nano-vaccine.</jobString>
+    <products>
+      <NanoVaccine_Necroa>1</NanoVaccine_Necroa>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_Necroa_x5</defName>
+    <label>make necroa nano-vaccine x5</label>
+    <description>Synthesize five necroa nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing necroa nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_Necroa>5</NanoVaccine_Necroa></products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_Necroa_x10</defName>
+    <label>make necroa nano-vaccine x10</label>
+    <description>Synthesize ten necroa nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing necroa nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_Necroa>10</NanoVaccine_Necroa></products>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_BloodRot</defName>
+    <label>archo-vaccinated (blood rot)</label>
+    <description>This pawn has been permanently vaccinated against blood rot by archotech nanotech. Their immune system will eliminate the blood infection instantly and completely. This effect is permanent.</description>
+    <comps>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_ArchoTrojanWatcher">
+        <hostileHediffDefName>BloodRot</hostileHediffDefName>
+      </li>
+    </comps>
+  </HediffDef>
+</Defs>

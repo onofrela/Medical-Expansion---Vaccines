@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="ArchoVaccineVialBase" ParentName="VaccineBase_Root" Abstract="True">
+    <techLevel>Archotech</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Health/ArchoVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>2500</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.1</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>MEV_VaccinesArcho</li>
+    </thingCategories>
+    <ingestible>
+      <ingestCommandString>Administer archo-vaccine</ingestCommandString>
+      <ingestReportString>administering an archo-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo-vaccine.</ingestReportStringEat>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_Flu</defName>
+    <label>archo-vaccine (flu)</label>
+    <description>An archotech-engineered vial containing a permanent flu vaccine. When administered, it permanently reprograms the pawn's immune system to eliminate influenza. Protection never fades.\n\nCannot be crafted — must be obtained from traders or as a rare reward.</description>
+    <ingestible>
+      <ingestReportString>administering the archo flu vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo flu vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>ArchoVaccinated_Flu</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_Plague</defName>
+    <label>archo-vaccine (plague)</label>
+    <description>An archotech-engineered vial containing a permanent plague vaccine. When administered, it permanently reprograms the pawn's immune system to eliminate plague. Protection never fades.\n\nCannot be crafted — must be obtained from traders or as a rare reward.</description>
+    <ingestible>
+      <ingestReportString>administering the archo plague vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo plague vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>ArchoVaccinated_Plague</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_Malaria</defName>
+    <label>archo-vaccine (malaria)</label>
+    <description>An archotech-engineered vial containing a permanent malaria vaccine. When administered, it permanently reprograms the pawn's immune system to eliminate malaria. Protection never fades.\n\nCannot be crafted — must be obtained from traders or as a rare reward.</description>
+    <ingestible>
+      <ingestReportString>administering the archo malaria vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo malaria vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>ArchoVaccinated_Malaria</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_SleepingSickness</defName>
+    <label>archo-vaccine (sleeping sickness)</label>
+    <description>An archotech-engineered vial containing a permanent sleeping sickness vaccine. When administered, it permanently reprograms the pawn's immune system to eliminate sleeping sickness. Protection never fades.\n\nCannot be crafted — must be obtained from traders or as a rare reward.</description>
+    <ingestible>
+      <ingestReportString>administering the archo sleeping sickness vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo sleeping sickness vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>ArchoVaccinated_SleepingSickness</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_Scaria</defName>
+    <label>archo-vaccine (scaria)</label>
+    <description>An archotech-engineered vial containing a permanent scaria vaccine. When administered, it permanently reprograms the pawn's immune system to eliminate scaria. Protection never fades.\n\nCannot be crafted — must be obtained from traders or as a rare reward.</description>
+    <ingestible>
+      <ingestReportString>administering the archo scaria vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo scaria vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>ArchoVaccinated_Scaria</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_Infection</defName>
+    <label>archo-vaccine (infection)</label>
+    <description>An archotech-engineered vial containing a permanent wound infection vaccine. When administered, it permanently reprograms the pawn's immune system to eliminate wound infections. Protection never fades.\n\nCannot be crafted — must be obtained from traders or as a rare reward.</description>
+    <ingestible>
+      <ingestReportString>administering the archo infection vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo infection vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>ArchoVaccinated_Infection</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_GutWorms</defName>
+    <label>archo-vaccine (gut worms)</label>
+    <description>An archotech-engineered vial containing a permanent gut worms vaccine. When administered, it permanently reprograms the pawn's immune system to eliminate intestinal parasites. Protection never fades.\n\nCannot be crafted — must be obtained from traders or as a rare reward.</description>
+    <ingestible>
+      <ingestReportString>administering the archo gut worms vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo gut worms vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>ArchoVaccinated_GutWorms</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_LungRot</defName>
+    <label>archo-vaccine (lung rot)</label>
+    <description>An archotech-engineered vial containing a permanent lung rot vaccine. When administered, it permanently reprograms the pawn's immune system to eliminate lung rot. Protection never fades.\n\nCannot be crafted — must be obtained from traders or as a rare reward.</description>
+    <ingestible>
+      <ingestReportString>administering the archo lung rot vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo lung rot vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>ArchoVaccinated_LungRot</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

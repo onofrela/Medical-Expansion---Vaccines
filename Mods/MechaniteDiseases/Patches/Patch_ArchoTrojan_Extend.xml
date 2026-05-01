@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ArchoVaccine_Mechanites"]/ingestible/outcomeDoers</xpath>
+    <value>
+      <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_MechaniteJailbreak">
+        <hostileHediffDefName>MedicalMechanites</hostileHediffDefName>
+        <beneficialHediffDef>StabilizedMedicalMechanites</beneficialHediffDef>
+        <watcherHediffDef>MEV_ArchoTrojan_Medical</watcherHediffDef>
+      </li>
+      <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_MechaniteJailbreak">
+        <hostileHediffDefName>BerserkerMechanites</hostileHediffDefName>
+        <beneficialHediffDef>StabilizedBerserkerMechanites</beneficialHediffDef>
+        <watcherHediffDef>MEV_ArchoTrojan_Berserker</watcherHediffDef>
+      </li>
+      <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_MechaniteJailbreak">
+        <hostileHediffDefName>TrainerMechanites</hostileHediffDefName>
+        <beneficialHediffDef>StabilizedTrainerMechanites</beneficialHediffDef>
+        <watcherHediffDef>MEV_ArchoTrojan_Trainer</watcherHediffDef>
+      </li>
+    </value>
+  </Operation>
+</Patch>

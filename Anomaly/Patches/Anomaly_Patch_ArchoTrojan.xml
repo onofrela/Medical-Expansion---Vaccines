@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ArchoVaccine_Mechanites"]/ingestible/outcomeDoers</xpath>
+    <value>
+      <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_MechaniteJailbreak">
+        <hostileHediffDefName>MetalhorrorImplant</hostileHediffDefName>
+        <watcherHediffDef>ArchoTrojan_MetalhorrorImplant</watcherHediffDef>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="ArchoVaccine_Mechanites"]/description</xpath>
+    <value>
+      <description>An archotech-engineered vial containing a broad-spectrum mechanite override payload. When administered, it installs permanent scanners in the pawn's body calibrated for fibrous mechanites, sensory mechanites, and gestating metalhorror implants. The moment any of them are detected, the scanner neutralises the threat instantly; mechanites are reprogrammed into beneficial enhancements, while metalhorror implants are eradicated before emergence.\n\nIf the pawn is already infected, any active fibrous or sensory mechanite infections are cleared on administration. Results in permanent enhanced movement, manipulation, sight and hearing — with no pain.\n\nCannot be crafted — must be obtained from exotic traders or as a rare reward.</description>
+    </value>
+  </Operation>
+</Patch>

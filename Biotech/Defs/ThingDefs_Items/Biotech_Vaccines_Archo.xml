@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_InfantIllness</defName>
+    <label>archo-vaccine (infant illness)</label>
+    <description>An archotech-engineered vial containing a permanent infant illness vaccine. When administered, it permanently reprograms the pawn's immune system to eliminate infant illness. Protection never fades.\n\nCannot be crafted — must be obtained from traders or as a rare reward.</description>
+    <ingestible>
+      <ingestReportString>administering the archo infant illness vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo infant illness vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>ArchoVaccinated_InfantIllness</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

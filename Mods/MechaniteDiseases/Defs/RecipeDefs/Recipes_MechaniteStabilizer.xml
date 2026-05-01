@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef ParentName="RecipeBase_MechaniteNeutralizer">
+    <defName>Make_NanoNeutralizer_MedicalMechanites</defName>
+    <label>make medical mechanite neutraliser</label>
+    <description>Synthesise a vial of hostile-mechanite disruptors that rapidly degrade and eliminate an active medical mechanite infestation within hours of administration.</description>
+    <jobString>Synthesizing medical mechanite neutraliser.</jobString>
+    <researchPrerequisite>Research_MechaniteBiology</researchPrerequisite>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>VaccineLab</li>
+    </recipeUsers>
+    <products>
+      <NanoNeutralizer_MedicalMechanites>1</NanoNeutralizer_MedicalMechanites>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_MechaniteNeutralizer">
+    <defName>Make_NanoNeutralizer_BerserkerMechanites</defName>
+    <label>make berserker mechanite neutraliser</label>
+    <description>Synthesise a vial of hostile-mechanite disruptors that rapidly degrade and eliminate an active berserker mechanite infestation within hours of administration.</description>
+    <jobString>Synthesizing berserker mechanite neutraliser.</jobString>
+    <researchPrerequisite>Research_MechaniteBiology</researchPrerequisite>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>VaccineLab</li>
+    </recipeUsers>
+    <products>
+      <NanoNeutralizer_BerserkerMechanites>1</NanoNeutralizer_BerserkerMechanites>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_MechaniteNeutralizer">
+    <defName>Make_NanoNeutralizer_TrainerMechanites</defName>
+    <label>make trainer mechanite neutraliser</label>
+    <description>Synthesise a vial of hostile-mechanite disruptors that rapidly degrade and eliminate an active trainer mechanite infestation within hours of administration.</description>
+    <jobString>Synthesizing trainer mechanite neutraliser.</jobString>
+    <researchPrerequisite>Research_MechaniteBiology</researchPrerequisite>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>VaccineLab</li>
+    </recipeUsers>
+    <products>
+      <NanoNeutralizer_TrainerMechanites>1</NanoNeutralizer_TrainerMechanites>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>Make_MechaniteStabilizer_Medical</defName>
+    <label>make medical mechanite stabilizer</label>
+    <description>Synthesize a medical mechanite stabilizer vial. Unlike the nano-neutraliser, this treatment permanently reprograms the mechanites over a 2-day integration process.</description>
+    <jobString>Synthesizing medical mechanite stabilizer.</jobString>
+    <workSkill>Intellectual</workSkill>
+    <workSkillLearnFactor>0.3</workSkillLearnFactor>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Drug</soundWorking>
+    <workAmount>3000</workAmount>
+    <researchPrerequisite>Research_MechaniteBiology</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>8</Intellectual>
+    </skillRequirements>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>VaccineLab</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>MedicineUltratech</li></thingDefs></filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>25</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineUltratech</li>
+        <li>ComponentSpacer</li>
+        <li>Plasteel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <MEV_MechaniteStabilizer_Medical>1</MEV_MechaniteStabilizer_Medical>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>Make_MechaniteStabilizer_Berserker</defName>
+    <label>make berserker mechanite stabilizer</label>
+    <description>Synthesize a berserker mechanite stabilizer vial. Unlike the nano-neutraliser, this treatment permanently reprograms the mechanites over a 2-day integration process.</description>
+    <jobString>Synthesizing berserker mechanite stabilizer.</jobString>
+    <workSkill>Intellectual</workSkill>
+    <workSkillLearnFactor>0.3</workSkillLearnFactor>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Drug</soundWorking>
+    <workAmount>3000</workAmount>
+    <researchPrerequisite>Research_MechaniteBiology</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>8</Intellectual>
+    </skillRequirements>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>VaccineLab</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>MedicineUltratech</li></thingDefs></filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>25</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineUltratech</li>
+        <li>ComponentSpacer</li>
+        <li>Plasteel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <MEV_MechaniteStabilizer_Berserker>1</MEV_MechaniteStabilizer_Berserker>
+    </products>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>Make_MechaniteStabilizer_Trainer</defName>
+    <label>make trainer mechanite stabilizer</label>
+    <description>Synthesize a trainer mechanite stabilizer vial. Unlike the nano-neutraliser, this treatment permanently reprograms the mechanites over a 2-day integration process.</description>
+    <jobString>Synthesizing trainer mechanite stabilizer.</jobString>
+    <workSkill>Intellectual</workSkill>
+    <workSkillLearnFactor>0.3</workSkillLearnFactor>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Drug</soundWorking>
+    <workAmount>3000</workAmount>
+    <researchPrerequisite>Research_MechaniteBiology</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>8</Intellectual>
+    </skillRequirements>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>VaccineLab</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>MedicineUltratech</li></thingDefs></filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>25</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineUltratech</li>
+        <li>ComponentSpacer</li>
+        <li>Plasteel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <MEV_MechaniteStabilizer_Trainer>1</MEV_MechaniteStabilizer_Trainer>
+    </products>
+  </RecipeDef>
+</Defs>

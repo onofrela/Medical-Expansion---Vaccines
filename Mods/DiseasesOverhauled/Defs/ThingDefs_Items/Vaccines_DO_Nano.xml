@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Diseases Overhauled - Nano tier vaccines -->
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DO_Tuberculosis</defName>
+    <label>nano-vaccine (tuberculosis)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize tuberculosis bacteria. When administered, provides near-instant immune suppression of the lung infection. Lasts ~180 days (3 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.82, 0.62, 0.40, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the tuberculosis nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the tuberculosis nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DO_Tuberculosis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DO_KindredDick</defName>
+    <label>nano-vaccine (Kindred-Dick virus)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the Kindred-Dick virus. When administered, provides near-instant suppression of this aggressive viral infection. Lasts ~60 days (1 year). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.85, 0.42, 0.65, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the Kindred-Dick nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the Kindred-Dick nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DO_KindredDick</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DO_EpsteinBarr</defName>
+    <label>nano-vaccine (Epstein-Barr virus)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the Epstein-Barr virus. When administered, provides near-instant elimination of the oncogenic virus. Lasts ~90 days. No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.45, 0.52, 0.88, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the Epstein-Barr nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the Epstein-Barr nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DO_EpsteinBarr</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DO_VoightBernstein</defName>
+    <label>nano-vaccine (Voight-Bernstein disease)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the Voight-Bernstein pathogen. When administered, provides near-instant suppression of the tumor-triggering agent. Lasts ~90 days. No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.95, 0.65, 0.30, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the Voight-Bernstein nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the Voight-Bernstein nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DO_VoightBernstein</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DO_HansenKampff</defName>
+    <label>nano-vaccine (Hansen-Kampff disease)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the Hansen-Kampff bacterium. When administered, provides near-instant suppression of this tropical bacterium. Lasts ~180 days (3 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.92, 0.85, 0.62, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the Hansen-Kampff nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the Hansen-Kampff nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DO_HansenKampff</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DO_NewReschianFever</defName>
+    <label>nano-vaccine (New Reschian fever)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the New Reschian fever pathogen. When administered, provides near-instant suppression of this neurodestructive organism. Lasts ~120 days (2 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.72, 0.40, 0.88, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the New Reschian fever nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the New Reschian fever nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DO_NewReschianFever</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DO_HepatitisK</defName>
+    <label>nano-vaccine (hepatitis K)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the hepatitis K virus. When administered, provides near-instant suppression of this hepatic infection. Lasts ~120 days (2 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.78, 0.85, 0.35, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the hepatitis K nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the hepatitis K nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DO_HepatitisK</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DO_Sepsis</defName>
+    <label>nano-prophylactic (sepsis)</label>
+    <description>A vial of engineered nanobots that patrol the bloodstream and neutralize bacterial proliferation before it becomes systemic sepsis. Lasts ~90 days. No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.88, 0.30, 0.35, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the sepsis nano-prophylactic.</ingestReportString>
+      <ingestReportStringEat>administers the sepsis nano-prophylactic.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DO_Sepsis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DO_CommonCold</defName>
+    <label>nano-vaccine (common cold)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the common cold virus. When administered, provides near-instant suppression of the respiratory infection. Lasts ~60 days (1 year). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.75, 0.92, 0.98, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the common cold nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the common cold nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DO_CommonCold</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DO_Inflammation</defName>
+    <label>nano anti-inflammatory prophylactic</label>
+    <description>A vial of engineered nanobots calibrated to suppress inflammatory response. When administered, provides near-instant neutralization of inflammation before it can escalate. Lasts ~60 days (1 year). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.95, 0.52, 0.38, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the nano anti-inflammatory prophylactic.</ingestReportString>
+      <ingestReportStringEat>administers the nano anti-inflammatory prophylactic.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DO_Inflammation</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+</Defs>

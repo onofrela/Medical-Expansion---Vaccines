@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEV_EnableQualityVariance>Enable quality variance</MEV_EnableQualityVariance>
+  <MEV_EnableQualityVarianceDesc>When enabled, vaccine duration and adverse effect chance scale with crafting quality. Disabled by default — with this off, all vaccines behave as Normal quality and can stack regardless of quality.</MEV_EnableQualityVarianceDesc>
+  <MEV_MetalhorrorNanoShieldActivatedLabel>Metalhorror implant detected</MEV_MetalhorrorNanoShieldActivatedLabel>
+  <MEV_MetalhorrorNanoShieldActivatedDesc>{PAWN_nameDef}'s nano-shield detected a metalhorror implant and triggered a mechanite adaptation cycle to fight it. Tend {PAWN_nameDef} regularly or the vaccine will fail.</MEV_MetalhorrorNanoShieldActivatedDesc>
+  <MEV_MetalhorrorNanoNeutralizerActivatedLabel>Metalhorror implant detected</MEV_MetalhorrorNanoNeutralizerActivatedLabel>
+  <MEV_MetalhorrorNanoNeutralizerActivatedDesc>{PAWN_nameDef}'s mechanite neutraliser detected a metalhorror implant and released a disruptor burst to destroy it. Monitor {PAWN_nameDef} until the backlash subsides.</MEV_MetalhorrorNanoNeutralizerActivatedDesc>
+  <MEV_MetalhorrorNanoVaccineFailedLabel>Nano-vaccine failed</MEV_MetalhorrorNanoVaccineFailedLabel>
+  <MEV_MetalhorrorNanoVaccineFailedDesc>The nano-vaccine in {PAWN_nameDef} has failed. The metalhorror implant survived the treatment and is emerging.</MEV_MetalhorrorNanoVaccineFailedDesc>
+</LanguageData>

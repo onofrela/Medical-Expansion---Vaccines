@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="DimonSever000.DiseasesPlus.Specific">
+    <defName>Make_ArchoVaccine_DP_CommonCold</defName>
+    <label>make archo-vaccine (DP common cold)</label>
+    <description>Upgrade a common cold nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (DP common cold).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DP_CommonCold</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DP_CommonCold</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DP_CommonCold>1</ArchoVaccine_DP_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="DimonSever000.DiseasesPlus.Specific">
+    <defName>Make_ArchoVaccine_DP_Conjunctivitis</defName>
+    <label>make archo-vaccine (conjunctivitis)</label>
+    <description>Upgrade a conjunctivitis nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (conjunctivitis).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DP_Conjunctivitis</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DP_Conjunctivitis</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DP_Conjunctivitis>1</ArchoVaccine_DP_Conjunctivitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="DimonSever000.DiseasesPlus.Specific">
+    <defName>Make_ArchoVaccine_DP_Otitis</defName>
+    <label>make archo-vaccine (otitis)</label>
+    <description>Upgrade an otitis nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (otitis).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DP_Otitis</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DP_Otitis</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DP_Otitis>1</ArchoVaccine_DP_Otitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="DimonSever000.DiseasesPlus.Specific">
+    <defName>Make_ArchoVaccine_DP_Tuberculosis</defName>
+    <label>make archo-vaccine (DP tuberculosis)</label>
+    <description>Upgrade a tuberculosis nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (DP tuberculosis).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DP_Tuberculosis</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DP_Tuberculosis</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DP_Tuberculosis>1</ArchoVaccine_DP_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="DimonSever000.DiseasesPlus.Specific">
+    <defName>Make_ArchoVaccine_DP_Pneumonia</defName>
+    <label>make archo-vaccine (pneumonia)</label>
+    <description>Upgrade a pneumonia nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (pneumonia).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DP_Pneumonia</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DP_Pneumonia</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DP_Pneumonia>1</ArchoVaccine_DP_Pneumonia></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="DimonSever000.DiseasesPlus.Specific">
+    <defName>Make_ArchoVaccine_DP_Sepsis</defName>
+    <label>make archo-prophylactic (DP sepsis)</label>
+    <description>Upgrade a sepsis nano-prophylactic into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-prophylactic (DP sepsis).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DP_Sepsis</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DP_Sepsis</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DP_Sepsis>1</ArchoVaccine_DP_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="DimonSever000.DiseasesPlus.Specific">
+    <defName>Make_ArchoVaccine_DP_AcuteHepatitis</defName>
+    <label>make archo-vaccine (acute hepatitis)</label>
+    <description>Upgrade an acute hepatitis nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (acute hepatitis).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DP_AcuteHepatitis</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DP_AcuteHepatitis</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DP_AcuteHepatitis>1</ArchoVaccine_DP_AcuteHepatitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="DimonSever000.DiseasesPlus.Specific">
+    <defName>Make_ArchoVaccine_DP_Angina</defName>
+    <label>make archo-vaccine (angina)</label>
+    <description>Upgrade an angina nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (angina).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DP_Angina</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DP_Angina</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DP_Angina>1</ArchoVaccine_DP_Angina></products>
+  </RecipeDef>
+
+</Defs>

@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Diseases Overhauled - Industrial tier vaccines -->
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DO_Tuberculosis</defName>
+    <label>tuberculosis vaccine</label>
+    <description>A vial containing a tuberculosis vaccine. When administered, it accelerates the pawn's immune response to suppress the bacterial lung infection before it becomes lethal. Lasts ~180 days (3 years). Must be kept below freezing or it will degrade.\n\nRequires research: Respiratory Pathogens.</description>
+    <graphicData>
+      <color>(0.70, 0.45, 0.15, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the tuberculosis vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the tuberculosis vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DO_Tuberculosis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DO_KindredDick</defName>
+    <label>Kindred-Dick vaccine</label>
+    <description>A vial containing a Kindred-Dick virus vaccine. When administered, it aggressively primes the pawn's immune system to neutralize this lethal viral infection. Lasts ~60 days (1 year). Must be kept below freezing or it will degrade.\n\nRequires research: Aggressive Viral Pathogens.</description>
+    <graphicData>
+      <color>(0.72, 0.18, 0.45, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the Kindred-Dick vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the Kindred-Dick vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DO_KindredDick</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DO_EpsteinBarr</defName>
+    <label>Epstein-Barr vaccine</label>
+    <description>A vial containing an Epstein-Barr virus vaccine. When administered, it primes the immune system to neutralize this oncogenic virus before it can trigger cancers or ulcers. Lasts ~90 days. Must be kept below freezing or it will degrade.\n\nRequires research: Viral Carcinogens.</description>
+    <graphicData>
+      <color>(0.20, 0.28, 0.72, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the Epstein-Barr vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the Epstein-Barr vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DO_EpsteinBarr</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DO_VoightBernstein</defName>
+    <label>Voight-Bernstein vaccine</label>
+    <description>A vial containing a Voight-Bernstein disease vaccine. When administered, it primes the immune system against the tumor-triggering pathogen. Lasts ~90 days. Must be kept below freezing or it will degrade.\n\nRequires research: Viral Carcinogens.</description>
+    <graphicData>
+      <color>(0.82, 0.48, 0.08, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the Voight-Bernstein vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the Voight-Bernstein vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DO_VoightBernstein</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DO_HansenKampff</defName>
+    <label>Hansen-Kampff vaccine</label>
+    <description>A vial containing a Hansen-Kampff disease vaccine (leprosy). When administered, it primes the immune system against this slow-progressing tropical bacterium. Lasts ~180 days (3 years). Must be kept below freezing or it will degrade.\n\nRequires research: Tropical Pathogens.</description>
+    <graphicData>
+      <color>(0.80, 0.72, 0.48, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the Hansen-Kampff vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the Hansen-Kampff vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DO_HansenKampff</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DO_NewReschianFever</defName>
+    <label>New Reschian fever vaccine</label>
+    <description>A vial containing a New Reschian fever vaccine. When administered, it primes the immune system against this exotic neurodestructive pathogen before it can cause cataracts, necrosis, or accelerated cognitive decline. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Exotic Fever Pathogens.</description>
+    <graphicData>
+      <color>(0.55, 0.15, 0.75, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the New Reschian fever vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the New Reschian fever vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DO_NewReschianFever</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DO_HepatitisK</defName>
+    <label>hepatitis K vaccine</label>
+    <description>A vial containing a hepatitis K vaccine. When administered, it primes the immune system to suppress this hepatic viral infection common on tropical fringeworlds. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Exotic Fever Pathogens.</description>
+    <graphicData>
+      <color>(0.65, 0.72, 0.18, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the hepatitis K vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the hepatitis K vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DO_HepatitisK</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DO_Sepsis</defName>
+    <label>anti-sepsis immunization</label>
+    <description>A vial containing a prophylactic anti-sepsis immunization. When administered, it primes the immune system to prevent blood poisoning from taking hold before it can cause organ damage or necrosis. Lasts ~90 days. Must be kept below freezing or it will degrade.\n\nRequires research: Sepsis Control.</description>
+    <graphicData>
+      <color>(0.72, 0.08, 0.12, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the anti-sepsis immunization.</ingestReportString>
+      <ingestReportStringEat>administers the anti-sepsis immunization.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DO_Sepsis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DO_CommonCold</defName>
+    <label>common cold vaccine</label>
+    <description>A vial containing a common cold vaccine. When administered, it primes the immune system to clear this self-limiting but debilitating viral infection faster. Lasts ~60 days (1 year). Must be kept below freezing or it will degrade.\n\nRequires research: Respiratory Pathogens.</description>
+    <graphicData>
+      <color>(0.62, 0.82, 0.92, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the common cold vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the common cold vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DO_CommonCold</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.05</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.01</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DO_Inflammation</defName>
+    <label>anti-inflammatory prophylactic</label>
+    <description>A vial containing a prophylactic anti-inflammatory serum. When administered, it primes the immune system to suppress inflammatory response before it can escalate to sepsis or secondary organ damage. Lasts ~60 days (1 year). Must be kept below freezing or it will degrade.\n\nRequires research: Inflammatory Control.</description>
+    <graphicData>
+      <color>(0.85, 0.30, 0.18, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the anti-inflammatory prophylactic.</ingestReportString>
+      <ingestReportStringEat>administers the anti-inflammatory prophylactic.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DO_Inflammation</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+</Defs>

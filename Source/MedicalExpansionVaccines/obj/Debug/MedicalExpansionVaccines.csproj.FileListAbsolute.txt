@@ -1,0 +1,8 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Vaccines\Source\MedicalExpansionVaccines\obj\Debug\MedicalExpansionVaccines.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Vaccines\Source\MedicalExpansionVaccines\obj\Debug\MedicalExpansionVaccines.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Vaccines\Source\MedicalExpansionVaccines\obj\Debug\MedicalExpansionVaccines.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Vaccines\1.6\Assemblies\MedicalExpansionVaccines.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Vaccines\1.6\Assemblies\MedicalExpansionVaccines.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Vaccines\Source\MedicalExpansionVaccines\obj\Debug\MedicalExpansionVaccines.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Vaccines\Source\MedicalExpansionVaccines\obj\Debug\MedicalExpansionVaccines.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Vaccines\Source\MedicalExpansionVaccines\obj\Debug\MedicalExpansionVaccines.sourcelink.json

@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Cybranian - Diseases+ - bulk recipe bases -->
+
+  <!-- BacterialControl tier: 1 MedInd, 5 Meat, 2 Neutro -->
+  <RecipeDef Name="RecipeBase_Vaccine_BacterialControl_DP_x5" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>4000</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_BacterialInfectionControl_DP</researchPrerequisite>
+    <skillRequirements><Intellectual>4</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_BacterialControl_DP_x10" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>7000</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_BacterialInfectionControl_DP</researchPrerequisite>
+    <skillRequirements><Intellectual>4</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>20</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- RespiratoryMedicine tier: 1 MedInd, 5 Meat, 2 Neutro -->
+  <RecipeDef Name="RecipeBase_Vaccine_RespiratoryMedicine_DP_x5" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>5600</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_RespiratoryMedicine_DP</researchPrerequisite>
+    <skillRequirements><Intellectual>5</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_RespiratoryMedicine_DP_x10" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>9800</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_RespiratoryMedicine_DP</researchPrerequisite>
+    <skillRequirements><Intellectual>5</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>20</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- SystemicControl tier: 1 MedInd, 5 Meat, 3 Neutro -->
+  <RecipeDef Name="RecipeBase_Vaccine_SystemicControl_DP_x5" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>6400</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_SystemicInfectionControl_DP</researchPrerequisite>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>25</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_SystemicControl_DP_x10" ParentName="RecipeBase_VaccineBulk" Abstract="True">
+    <workAmount>11200</workAmount>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <researchPrerequisite>Research_SystemicInfectionControl_DP</researchPrerequisite>
+    <skillRequirements><Intellectual>6</Intellectual></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>50</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li></thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- ===== INDUSTRIAL BULK x5 ===== -->
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_Basic_x5">
+    <defName>Make_Vaccine_DP_CommonCold_x5</defName>
+    <label>make common cold vaccine x5</label>
+    <description>Produce five common cold vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making common cold vaccines in bulk.</jobString>
+    <products><Vaccine_DP_CommonCold>5</Vaccine_DP_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_BacterialControl_DP_x5">
+    <defName>Make_Vaccine_DP_Conjunctivitis_x5</defName>
+    <label>make conjunctivitis vaccine x5</label>
+    <description>Produce five conjunctivitis vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making conjunctivitis vaccines in bulk.</jobString>
+    <products><Vaccine_DP_Conjunctivitis>5</Vaccine_DP_Conjunctivitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_BacterialControl_DP_x5">
+    <defName>Make_Vaccine_DP_Otitis_x5</defName>
+    <label>make otitis vaccine x5</label>
+    <description>Produce five otitis vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making otitis vaccines in bulk.</jobString>
+    <products><Vaccine_DP_Otitis>5</Vaccine_DP_Otitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryMedicine_DP_x5">
+    <defName>Make_Vaccine_DP_Tuberculosis_x5</defName>
+    <label>make tuberculosis vaccine x5</label>
+    <description>Produce five tuberculosis vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making tuberculosis vaccines in bulk.</jobString>
+    <products><Vaccine_DP_Tuberculosis>5</Vaccine_DP_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryMedicine_DP_x5">
+    <defName>Make_Vaccine_DP_Pneumonia_x5</defName>
+    <label>make pneumonia vaccine x5</label>
+    <description>Produce five pneumonia vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making pneumonia vaccines in bulk.</jobString>
+    <products><Vaccine_DP_Pneumonia>5</Vaccine_DP_Pneumonia></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_SystemicControl_DP_x5">
+    <defName>Make_Vaccine_DP_Sepsis_x5</defName>
+    <label>make anti-sepsis prophylactic x5</label>
+    <description>Produce five anti-sepsis prophylactic vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making anti-sepsis prophylactics in bulk.</jobString>
+    <products><Vaccine_DP_Sepsis>5</Vaccine_DP_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_BacterialControl_DP_x5">
+    <defName>Make_Vaccine_DP_Angina_x5</defName>
+    <label>make angina vaccine x5</label>
+    <description>Produce five angina vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making angina vaccines in bulk.</jobString>
+    <products><Vaccine_DP_Angina>5</Vaccine_DP_Angina></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_SystemicControl_DP_x5">
+    <defName>Make_Vaccine_DP_AcuteHepatitis_x5</defName>
+    <label>make acute hepatitis vaccine x5</label>
+    <description>Produce five acute hepatitis vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making acute hepatitis vaccines in bulk.</jobString>
+    <products><Vaccine_DP_AcuteHepatitis>5</Vaccine_DP_AcuteHepatitis></products>
+  </RecipeDef>
+
+  <!-- ===== INDUSTRIAL BULK x10 ===== -->
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_Basic_x10">
+    <defName>Make_Vaccine_DP_CommonCold_x10</defName>
+    <label>make common cold vaccine x10</label>
+    <description>Produce ten common cold vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making common cold vaccines in bulk.</jobString>
+    <products><Vaccine_DP_CommonCold>10</Vaccine_DP_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_BacterialControl_DP_x10">
+    <defName>Make_Vaccine_DP_Conjunctivitis_x10</defName>
+    <label>make conjunctivitis vaccine x10</label>
+    <description>Produce ten conjunctivitis vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making conjunctivitis vaccines in bulk.</jobString>
+    <products><Vaccine_DP_Conjunctivitis>10</Vaccine_DP_Conjunctivitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_BacterialControl_DP_x10">
+    <defName>Make_Vaccine_DP_Otitis_x10</defName>
+    <label>make otitis vaccine x10</label>
+    <description>Produce ten otitis vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making otitis vaccines in bulk.</jobString>
+    <products><Vaccine_DP_Otitis>10</Vaccine_DP_Otitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryMedicine_DP_x10">
+    <defName>Make_Vaccine_DP_Tuberculosis_x10</defName>
+    <label>make tuberculosis vaccine x10</label>
+    <description>Produce ten tuberculosis vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making tuberculosis vaccines in bulk.</jobString>
+    <products><Vaccine_DP_Tuberculosis>10</Vaccine_DP_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryMedicine_DP_x10">
+    <defName>Make_Vaccine_DP_Pneumonia_x10</defName>
+    <label>make pneumonia vaccine x10</label>
+    <description>Produce ten pneumonia vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making pneumonia vaccines in bulk.</jobString>
+    <products><Vaccine_DP_Pneumonia>10</Vaccine_DP_Pneumonia></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_SystemicControl_DP_x10">
+    <defName>Make_Vaccine_DP_Sepsis_x10</defName>
+    <label>make anti-sepsis prophylactic x10</label>
+    <description>Produce ten anti-sepsis prophylactic vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making anti-sepsis prophylactics in bulk.</jobString>
+    <products><Vaccine_DP_Sepsis>10</Vaccine_DP_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_BacterialControl_DP_x10">
+    <defName>Make_Vaccine_DP_Angina_x10</defName>
+    <label>make angina vaccine x10</label>
+    <description>Produce ten angina vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making angina vaccines in bulk.</jobString>
+    <products><Vaccine_DP_Angina>10</Vaccine_DP_Angina></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_SystemicControl_DP_x10">
+    <defName>Make_Vaccine_DP_AcuteHepatitis_x10</defName>
+    <label>make acute hepatitis vaccine x10</label>
+    <description>Produce ten acute hepatitis vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making acute hepatitis vaccines in bulk.</jobString>
+    <products><Vaccine_DP_AcuteHepatitis>10</Vaccine_DP_AcuteHepatitis></products>
+  </RecipeDef>
+
+  <!-- ===== NANO BULK x5 ===== -->
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DP_CommonCold_x5</defName>
+    <label>make common cold nano-vaccine x5</label>
+    <description>Synthesize five common cold nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing common cold nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_CommonCold>5</NanoVaccine_DP_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DP_Conjunctivitis_x5</defName>
+    <label>make conjunctivitis nano-vaccine x5</label>
+    <description>Synthesize five conjunctivitis nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing conjunctivitis nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_Conjunctivitis>5</NanoVaccine_DP_Conjunctivitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DP_Otitis_x5</defName>
+    <label>make otitis nano-vaccine x5</label>
+    <description>Synthesize five otitis nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing otitis nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_Otitis>5</NanoVaccine_DP_Otitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DP_Tuberculosis_x5</defName>
+    <label>make tuberculosis nano-vaccine x5</label>
+    <description>Synthesize five tuberculosis nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing tuberculosis nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_Tuberculosis>5</NanoVaccine_DP_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DP_Pneumonia_x5</defName>
+    <label>make pneumonia nano-vaccine x5</label>
+    <description>Synthesize five pneumonia nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing pneumonia nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_Pneumonia>5</NanoVaccine_DP_Pneumonia></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DP_Sepsis_x5</defName>
+    <label>make sepsis nano-prophylactic x5</label>
+    <description>Synthesize five sepsis nano-prophylactic vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing sepsis nano-prophylactics in bulk.</jobString>
+    <products><NanoVaccine_DP_Sepsis>5</NanoVaccine_DP_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DP_Angina_x5</defName>
+    <label>make angina nano-vaccine x5</label>
+    <description>Synthesize five angina nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing angina nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_Angina>5</NanoVaccine_DP_Angina></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x5">
+    <defName>Make_NanoVaccine_DP_AcuteHepatitis_x5</defName>
+    <label>make acute hepatitis nano-vaccine x5</label>
+    <description>Synthesize five acute hepatitis nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing acute hepatitis nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_AcuteHepatitis>5</NanoVaccine_DP_AcuteHepatitis></products>
+  </RecipeDef>
+
+  <!-- ===== NANO BULK x10 ===== -->
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DP_CommonCold_x10</defName>
+    <label>make common cold nano-vaccine x10</label>
+    <description>Synthesize ten common cold nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing common cold nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_CommonCold>10</NanoVaccine_DP_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DP_Conjunctivitis_x10</defName>
+    <label>make conjunctivitis nano-vaccine x10</label>
+    <description>Synthesize ten conjunctivitis nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing conjunctivitis nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_Conjunctivitis>10</NanoVaccine_DP_Conjunctivitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DP_Otitis_x10</defName>
+    <label>make otitis nano-vaccine x10</label>
+    <description>Synthesize ten otitis nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing otitis nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_Otitis>10</NanoVaccine_DP_Otitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DP_Tuberculosis_x10</defName>
+    <label>make tuberculosis nano-vaccine x10</label>
+    <description>Synthesize ten tuberculosis nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing tuberculosis nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_Tuberculosis>10</NanoVaccine_DP_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DP_Pneumonia_x10</defName>
+    <label>make pneumonia nano-vaccine x10</label>
+    <description>Synthesize ten pneumonia nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing pneumonia nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_Pneumonia>10</NanoVaccine_DP_Pneumonia></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DP_Sepsis_x10</defName>
+    <label>make sepsis nano-prophylactic x10</label>
+    <description>Synthesize ten sepsis nano-prophylactic vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing sepsis nano-prophylactics in bulk.</jobString>
+    <products><NanoVaccine_DP_Sepsis>10</NanoVaccine_DP_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DP_Angina_x10</defName>
+    <label>make angina nano-vaccine x10</label>
+    <description>Synthesize ten angina nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing angina nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_Angina>10</NanoVaccine_DP_Angina></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine_x10">
+    <defName>Make_NanoVaccine_DP_AcuteHepatitis_x10</defName>
+    <label>make acute hepatitis nano-vaccine x10</label>
+    <description>Synthesize ten acute hepatitis nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing acute hepatitis nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_DP_AcuteHepatitis>10</NanoVaccine_DP_AcuteHepatitis></products>
+  </RecipeDef>
+
+</Defs>

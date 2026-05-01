@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="Ogliss.Mythos.DiseasesOverhauled">
+    <defName>Make_ArchoVaccine_DO_Tuberculosis</defName>
+    <label>make archo-vaccine (DO tuberculosis)</label>
+    <description>Upgrade a tuberculosis nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (DO tuberculosis).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DO_Tuberculosis</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DO_Tuberculosis</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DO_Tuberculosis>1</ArchoVaccine_DO_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="Ogliss.Mythos.DiseasesOverhauled">
+    <defName>Make_ArchoVaccine_DO_KindredDick</defName>
+    <label>make archo-vaccine (Kindred-Dick)</label>
+    <description>Upgrade a Kindred-Dick nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (Kindred-Dick).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DO_KindredDick</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DO_KindredDick</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DO_KindredDick>1</ArchoVaccine_DO_KindredDick></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="Ogliss.Mythos.DiseasesOverhauled">
+    <defName>Make_ArchoVaccine_DO_EpsteinBarr</defName>
+    <label>make archo-vaccine (Epstein-Barr)</label>
+    <description>Upgrade an Epstein-Barr nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (Epstein-Barr).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DO_EpsteinBarr</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DO_EpsteinBarr</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DO_EpsteinBarr>1</ArchoVaccine_DO_EpsteinBarr></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="Ogliss.Mythos.DiseasesOverhauled">
+    <defName>Make_ArchoVaccine_DO_VoightBernstein</defName>
+    <label>make archo-vaccine (Voight-Bernstein)</label>
+    <description>Upgrade a Voight-Bernstein nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (Voight-Bernstein).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DO_VoightBernstein</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DO_VoightBernstein</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DO_VoightBernstein>1</ArchoVaccine_DO_VoightBernstein></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="Ogliss.Mythos.DiseasesOverhauled">
+    <defName>Make_ArchoVaccine_DO_HansenKampff</defName>
+    <label>make archo-vaccine (Hansen-Kampff)</label>
+    <description>Upgrade a Hansen-Kampff nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (Hansen-Kampff).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DO_HansenKampff</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DO_HansenKampff</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DO_HansenKampff>1</ArchoVaccine_DO_HansenKampff></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="Ogliss.Mythos.DiseasesOverhauled">
+    <defName>Make_ArchoVaccine_DO_NewReschianFever</defName>
+    <label>make archo-vaccine (New Reschian fever)</label>
+    <description>Upgrade a New Reschian fever nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (New Reschian fever).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DO_NewReschianFever</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DO_NewReschianFever</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DO_NewReschianFever>1</ArchoVaccine_DO_NewReschianFever></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="Ogliss.Mythos.DiseasesOverhauled">
+    <defName>Make_ArchoVaccine_DO_HepatitisK</defName>
+    <label>make archo-vaccine (hepatitis K)</label>
+    <description>Upgrade a hepatitis K nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (hepatitis K).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DO_HepatitisK</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DO_HepatitisK</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DO_HepatitisK>1</ArchoVaccine_DO_HepatitisK></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="Ogliss.Mythos.DiseasesOverhauled">
+    <defName>Make_ArchoVaccine_DO_Sepsis</defName>
+    <label>make archo-prophylactic (DO sepsis)</label>
+    <description>Upgrade a sepsis nano-prophylactic into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-prophylactic (DO sepsis).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DO_Sepsis</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DO_Sepsis</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DO_Sepsis>1</ArchoVaccine_DO_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="Ogliss.Mythos.DiseasesOverhauled">
+    <defName>Make_ArchoVaccine_DO_CommonCold</defName>
+    <label>make archo-vaccine (DO common cold)</label>
+    <description>Upgrade a common cold nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (DO common cold).</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DO_CommonCold</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DO_CommonCold</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DO_CommonCold>1</ArchoVaccine_DO_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" MayRequire="Ogliss.Mythos.DiseasesOverhauled">
+    <defName>Make_ArchoVaccine_DO_Inflammation</defName>
+    <label>make archo anti-inflammatory prophylactic</label>
+    <description>Upgrade an anti-inflammatory nano-prophylactic into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo anti-inflammatory prophylactic.</jobString>
+    <ingredients>
+      <li><filter><thingDefs><li>NanoVaccine_DO_Inflammation</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>NanoVaccine_DO_Inflammation</li><li>ArchotechScrap</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><ArchoVaccine_DO_Inflammation>1</ArchoVaccine_DO_Inflammation></products>
+  </RecipeDef>
+
+</Defs>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <AdaptiveStorage.GraphicsDef MayRequire="adaptive.storage.framework">
+        <defName>MEV_VaccineFridgeGraphics</defName>
+        <targetDef>MEV_VaccineFridge</targetDef>
+        <showContainedItems>false</showContainedItems>
+        <itemGraphics>
+            <columns>
+                <c0>
+                    <rows>
+                        <r0>
+                            <stackBehaviour>Circle</stackBehaviour>
+                        </r0>
+                    </rows>
+                </c0>
+            </columns>
+        </itemGraphics>
+    </AdaptiveStorage.GraphicsDef>
+	<ThingDef ParentName="FurnitureBase">
+		<defName>MEV_VaccineFridge</defName>
+		<label>vaccine fridge</label>
+		<description>A powered, sealed container specialized to freeze and safely store perishable vaccines.</description>
+		<thingClass>Building_Storage</thingClass>
+		<graphicData>
+			<texPath>Things/Building/Refrigerator/VaccineFridge</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.2,1.2)</drawSize>
+            <drawOffset>(0, 0, -0.04)</drawOffset>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+			</damageData>
+		</graphicData>
+		<drawGUIOverlay>true</drawGUIOverlay>
+		<uiIconScale>0.8</uiIconScale>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<fillPercent>0.4</fillPercent>
+		<castEdgeShadows>true</castEdgeShadows>
+		<pathCost>50</pathCost>
+		<rotatable>false</rotatable>
+		<defaultPlacingRot>North</defaultPlacingRot>
+		<staticSunShadowHeight>0.5</staticSunShadowHeight>
+		<surfaceType>Item</surfaceType>
+		<canOverlapZones>false</canOverlapZones>
+		<size>(1,1)</size>
+		<statBases>
+			<MaxHitPoints>70</MaxHitPoints>
+			<Mass>15</Mass>
+			<WorkToBuild>1500</WorkToBuild>
+			<Flammability>0.5</Flammability>
+		</statBases>
+		<costList>
+			<Steel>40</Steel>
+			<ComponentIndustrial>1</ComponentIndustrial>
+		</costList>
+		<inspectorTabs>
+			<li>ITab_Storage</li>
+		</inspectorTabs>
+		<researchPrerequisites>
+            <li>Research_BasicImmunology</li>
+		</researchPrerequisites>
+		<building>
+			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+			<maxItemsInCell>10</maxItemsInCell>
+			<blueprintClass>Blueprint_Storage</blueprintClass>
+			<fixedStorageSettings>
+				<filter>
+					<categories>
+						<li>MEV_VaccinesCategory</li>
+					</categories>
+				</filter>
+			</fixedStorageSettings>
+			<defaultStorageSettings>
+				<priority>Important</priority>
+				<filter>
+					<categories>
+						<li>MEV_VaccinesCategory</li>
+					</categories>
+				</filter>
+			</defaultStorageSettings>
+			<paintable>true</paintable>
+		</building>
+		<constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+		<comps>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>80</basePowerConsumption>
+			</li>
+			<li Class="CompProperties_Flickable"/>
+		</comps>
+		<modExtensions>
+			<li Class="MedicalExpansionVaccines.VaccineFridge" />
+		</modExtensions>
+		<designationCategory>Temperature</designationCategory>
+		<clearBuildingArea>true</clearBuildingArea>
+	</ThingDef>
+</Defs>

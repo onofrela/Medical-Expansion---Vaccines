@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- ===== INDUSTRIAL TIER ===== -->
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DO_Tuberculosis</defName>
+    <label>vaccinated (tuberculosis)</label>
+    <description>This pawn has been vaccinated against tuberculosis. Their immune system will suppress the bacterial lung infection significantly faster than normal. Lasts ~180 days (3 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00556</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>Tuberculosis</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DO_KindredDick</defName>
+    <label>vaccinated (Kindred-Dick virus)</label>
+    <description>This pawn has been vaccinated against the Kindred-Dick virus. Their immune system will combat this aggressive viral infection significantly faster than normal. Lasts ~60 days (1 year).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>KindredDickVirus</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DO_EpsteinBarr</defName>
+    <label>vaccinated (Epstein-Barr virus)</label>
+    <description>This pawn has been vaccinated against the Epstein-Barr virus. Their immune system will suppress the oncogenic virus before it triggers cancerous complications. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>EpsteinBarrVirus</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DO_VoightBernstein</defName>
+    <label>vaccinated (Voight-Bernstein disease)</label>
+    <description>This pawn has been vaccinated against Voight-Bernstein disease. Their immune system will suppress the tumor-triggering pathogen before it can establish itself. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>VoightBernsteinDisease</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DO_HansenKampff</defName>
+    <label>vaccinated (Hansen-Kampff disease)</label>
+    <description>This pawn has been vaccinated against Hansen-Kampff disease (leprosy). Their immune system will resist this slow-progressing tropical bacterium. Lasts ~180 days (3 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00556</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>HansenKampffDisease</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DO_NewReschianFever</defName>
+    <label>vaccinated (New Reschian fever)</label>
+    <description>This pawn has been vaccinated against New Reschian fever. Their immune system will suppress this exotic neurodestructive pathogen before it triggers cataracts, necrosis, or accelerated aging. Lasts ~120 days (2 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>NewReschianFever</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DO_HepatitisK</defName>
+    <label>vaccinated (hepatitis K)</label>
+    <description>This pawn has been vaccinated against hepatitis K. Their immune system will suppress this hepatic viral infection before it can damage liver function. Lasts ~120 days (2 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.12</maxDiseaseSeverity>
+        <linkedDiseaseDefName>HepatitisK</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== NANO TIER ===== -->
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DO_Tuberculosis</defName>
+    <label>nano-vaccinated (tuberculosis)</label>
+    <description>This pawn has been treated with a nano-vaccine against tuberculosis. Engineered nanobots provide near-instant suppression of the bacterial lung infection. Lasts ~180 days (3 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00556</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>Tuberculosis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DO_KindredDick</defName>
+    <label>nano-vaccinated (Kindred-Dick virus)</label>
+    <description>This pawn has been treated with a nano-vaccine against the Kindred-Dick virus. Engineered nanobots provide near-instant suppression of this aggressive viral infection. Lasts ~60 days (1 year).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>KindredDickVirus</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DO_EpsteinBarr</defName>
+    <label>nano-vaccinated (Epstein-Barr virus)</label>
+    <description>This pawn has been treated with a nano-vaccine against the Epstein-Barr virus. Engineered nanobots neutralize the oncogenic virus on contact. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>EpsteinBarrVirus</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DO_VoightBernstein</defName>
+    <label>nano-vaccinated (Voight-Bernstein disease)</label>
+    <description>This pawn has been treated with a nano-vaccine against Voight-Bernstein disease. Engineered nanobots neutralize the tumor-triggering pathogen on contact. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>VoightBernsteinDisease</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DO_HansenKampff</defName>
+    <label>nano-vaccinated (Hansen-Kampff disease)</label>
+    <description>This pawn has been treated with a nano-vaccine against Hansen-Kampff disease. Engineered nanobots suppress the tropical bacterium before it can take hold. Lasts ~180 days (3 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00556</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>HansenKampffDisease</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DO_NewReschianFever</defName>
+    <label>nano-vaccinated (New Reschian fever)</label>
+    <description>This pawn has been treated with a nano-vaccine against New Reschian fever. Engineered nanobots neutralize this neurodestructive pathogen on contact. Lasts ~120 days (2 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>NewReschianFever</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DO_HepatitisK</defName>
+    <label>nano-vaccinated (hepatitis K)</label>
+    <description>This pawn has been treated with a nano-vaccine against hepatitis K. Engineered nanobots neutralize the hepatic virus on contact. Lasts ~120 days (2 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>HepatitisK</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== ARCHO TIER ===== -->
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DO_Tuberculosis</defName>
+    <label>archo-vaccinated (tuberculosis)</label>
+    <description>This pawn has been permanently vaccinated against tuberculosis by archotech nanotech. Their immune system will eliminate the bacterial lung infection instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>Tuberculosis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DO_KindredDick</defName>
+    <label>archo-vaccinated (Kindred-Dick virus)</label>
+    <description>This pawn has been permanently vaccinated against the Kindred-Dick virus by archotech nanotech. Their immune system will eliminate the viral infection instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>KindredDickVirus</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DO_EpsteinBarr</defName>
+    <label>archo-vaccinated (Epstein-Barr virus)</label>
+    <description>This pawn has been permanently vaccinated against the Epstein-Barr virus by archotech nanotech. Their immune system will eliminate the oncogenic virus instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>EpsteinBarrVirus</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DO_VoightBernstein</defName>
+    <label>archo-vaccinated (Voight-Bernstein disease)</label>
+    <description>This pawn has been permanently vaccinated against Voight-Bernstein disease by archotech nanotech. Their immune system will eliminate the tumor-triggering pathogen instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>VoightBernsteinDisease</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DO_HansenKampff</defName>
+    <label>archo-vaccinated (Hansen-Kampff disease)</label>
+    <description>This pawn has been permanently vaccinated against Hansen-Kampff disease by archotech nanotech. Their immune system will eliminate this tropical bacterium instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>HansenKampffDisease</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DO_NewReschianFever</defName>
+    <label>archo-vaccinated (New Reschian fever)</label>
+    <description>This pawn has been permanently vaccinated against New Reschian fever by archotech nanotech. Their immune system will eliminate this neurodestructive pathogen instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>NewReschianFever</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DO_HepatitisK</defName>
+    <label>archo-vaccinated (hepatitis K)</label>
+    <description>This pawn has been permanently vaccinated against hepatitis K by archotech nanotech. Their immune system will eliminate the hepatic virus instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>HepatitisK</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+
+  <!-- ===== DO SEPSIS - INDUSTRIAL ===== -->
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DO_Sepsis</defName>
+    <label>vaccinated (sepsis)</label>
+    <description>This pawn has been treated with a prophylactic anti-sepsis immunization. Their immune system is primed to suppress blood poisoning before it can cause organ damage or necrosis. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.9</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.07</maxDiseaseSeverity>
+        <linkedDiseaseDefName>Sepsis</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== DO SEPSIS - NANO ===== -->
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DO_Sepsis</defName>
+    <label>nano-vaccinated (sepsis)</label>
+    <description>This pawn has been treated with a nano-prophylactic against sepsis. Engineered nanobots patrol the bloodstream and neutralize bacterial proliferation before it becomes systemic. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>Sepsis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== DO SEPSIS - ARCHO ===== -->
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DO_Sepsis</defName>
+    <label>archo-vaccinated (sepsis)</label>
+    <description>This pawn has been permanently treated with an archo-prophylactic against sepsis. Archotech nanobots permanently patrol the bloodstream and prevent blood poisoning from ever taking hold. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>Sepsis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== COMMON COLD - INDUSTRIAL ===== -->
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DO_CommonCold</defName>
+    <label>vaccinated (common cold)</label>
+    <description>This pawn has been vaccinated against the common cold. Their immune system will directly suppress the viral respiratory infection before symptoms can worsen. Lasts ~60 days (1 year).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>CommonCold</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== COMMON COLD - NANO ===== -->
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DO_CommonCold</defName>
+    <label>nano-vaccinated (common cold)</label>
+    <description>This pawn has been treated with a nano-vaccine against the common cold. Engineered nanobots neutralize the respiratory virus on contact. Lasts ~60 days (1 year).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>CommonCold</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== COMMON COLD - ARCHO ===== -->
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DO_CommonCold</defName>
+    <label>archo-vaccinated (common cold)</label>
+    <description>This pawn has been permanently vaccinated against the common cold by archotech nanotech. Their immune system will eliminate the respiratory virus instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>CommonCold</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== INFLAMMATION - INDUSTRIAL ===== -->
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DO_Inflammation</defName>
+    <label>anti-inflammatory prophylactic (vaccinated)</label>
+    <description>This pawn has been given an anti-inflammatory prophylactic. Their immune system is primed to suppress inflammatory response before it can escalate to sepsis. Lasts ~60 days (1 year). Inflammation grows at 0.7/day — this serum neutralizes it at 0.8/day.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.8</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.3</maxDiseaseSeverity>
+        <linkedDiseaseDefName>Inflammation</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== INFLAMMATION - NANO ===== -->
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DO_Inflammation</defName>
+    <label>nano-anti-inflammatory prophylactic</label>
+    <description>This pawn has been treated with a nano anti-inflammatory prophylactic. Engineered nanobots suppress inflammatory response on contact before it can cause sepsis. Lasts ~60 days (1 year).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>Inflammation</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== INFLAMMATION - ARCHO ===== -->
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DO_Inflammation</defName>
+    <label>archo-anti-inflammatory prophylactic</label>
+    <description>This pawn has been permanently treated with an archo anti-inflammatory prophylactic. Archotech nanobots permanently suppress inflammatory response, preventing it from ever escalating. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>Inflammation</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+</Defs>

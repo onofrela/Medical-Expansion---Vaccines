@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoNeutralizer_MedicalMechanites</defName>
+    <label>nano-neutraliser (medical mechanites)</label>
+    <description>A precision-engineered cocktail of inhibitor compounds specifically tuned for medical mechanites. When injected, it suppresses the pathological expression of the medical strain, keeping pain and rest penalties locked in their mild form for approximately 60 days.\n\nDoes not eliminate the mechanites. Must be re-administered when the effect expires. Use a mechanite stabilizer for a permanent solution.\n\nNo cold storage required. Requires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/MechaniteVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(0.40, 0.70, 0.85, 1)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>700</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer nano-neutraliser</ingestCommandString>
+      <ingestReportString>administering the medical mechanite nano-neutraliser.</ingestReportString>
+      <ingestReportStringEat>administers the medical mechanite nano-neutraliser.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>NanoNeutralizer_MedicalMechanites_Effect</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoNeutralizer_BerserkerMechanites</defName>
+    <label>nano-neutraliser (berserker mechanites)</label>
+    <description>A precision-engineered cocktail of inhibitor compounds specifically tuned for berserker mechanites. When injected, it suppresses the violent control routines, preventing berserk episodes and reducing pain to a minimum for approximately 60 days.\n\nDoes not eliminate the mechanites. Must be re-administered when the effect expires. Use a mechanite stabilizer for a permanent solution.\n\nNo cold storage required. Requires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/MechaniteVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(0.85, 0.45, 0.35, 1)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>700</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer nano-neutraliser</ingestCommandString>
+      <ingestReportString>administering the berserker mechanite nano-neutraliser.</ingestReportString>
+      <ingestReportStringEat>administers the berserker mechanite nano-neutraliser.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>NanoNeutralizer_BerserkerMechanites_Effect</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoNeutralizer_TrainerMechanites</defName>
+    <label>nano-neutraliser (trainer mechanites)</label>
+    <description>A precision-engineered cocktail of inhibitor compounds specifically tuned for trainer mechanites. When injected, it suppresses their painful expression, preserving cognitive enhancements without the debilitating pain for approximately 60 days.\n\nDoes not eliminate the mechanites. Must be re-administered when the effect expires. Use a mechanite stabilizer for a permanent solution.\n\nNo cold storage required. Requires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/MechaniteVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(0.55, 0.85, 0.40, 1)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>700</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer nano-neutraliser</ingestCommandString>
+      <ingestReportString>administering the trainer mechanite nano-neutraliser.</ingestReportString>
+      <ingestReportStringEat>administers the trainer mechanite nano-neutraliser.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>NanoNeutralizer_TrainerMechanites_Effect</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>MEV_MechaniteStabilizer_Medical</defName>
+    <label>mechanite stabilizer (medical)</label>
+    <description>A precision-engineered payload of reprogramming nanobots calibrated for medical mechanites. When injected, they begin overwriting the mechanites' pathological routines at the molecular level. The process takes approximately 2 days and causes mild discomfort while the body adapts.\n\nIf medical mechanites are still present when the process completes, they are permanently locked into their stable, beneficial form. Does not protect against future infections.\n\nNo cold storage required. Requires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/MechaniteVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(0.30, 0.55, 0.75, 1)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>1200</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer mechanite stabilizer</ingestCommandString>
+      <ingestReportString>administering the medical mechanite stabilizer.</ingestReportString>
+      <ingestReportStringEat>administers the medical mechanite stabilizer.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>MechaniteStabilizer_Primed_Medical</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>MEV_MechaniteStabilizer_Berserker</defName>
+    <label>mechanite stabilizer (berserker)</label>
+    <description>A precision-engineered payload of reprogramming nanobots calibrated for berserker mechanites. When injected, they begin overwriting the mechanites' violent control routines at the molecular level. The process takes approximately 2 days and causes mild discomfort while the body adapts.\n\nIf berserker mechanites are still present when the process completes, they are permanently locked into their stable, beneficial form. Does not protect against future infections.\n\nNo cold storage required. Requires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/MechaniteVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(0.75, 0.35, 0.25, 1)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>1200</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer mechanite stabilizer</ingestCommandString>
+      <ingestReportString>administering the berserker mechanite stabilizer.</ingestReportString>
+      <ingestReportStringEat>administers the berserker mechanite stabilizer.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>MechaniteStabilizer_Primed_Berserker</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>MEV_MechaniteStabilizer_Trainer</defName>
+    <label>mechanite stabilizer (trainer)</label>
+    <description>A precision-engineered payload of reprogramming nanobots calibrated for trainer mechanites. When injected, they begin overwriting the mechanites' painful expression at the molecular level. The process takes approximately 2 days and causes mild discomfort while the body adapts.\n\nIf trainer mechanites are still present when the process completes, they are permanently locked into their stable, beneficial form. Does not protect against future infections.\n\nNo cold storage required. Requires research: Mechanite Biology.</description>
+    <graphicData>
+      <texPath>Things/Item/Health/MechaniteVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(0.40, 0.70, 0.25, 1)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>1200</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <ingestible>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <ingestCommandString>Administer mechanite stabilizer</ingestCommandString>
+      <ingestReportString>administering the trainer mechanite stabilizer.</ingestReportString>
+      <ingestReportStringEat>administers the trainer mechanite stabilizer.</ingestReportStringEat>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Medical</drugCategory>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <chairSearchRadius>0</chairSearchRadius>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>MechaniteStabilizer_Primed_Trainer</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

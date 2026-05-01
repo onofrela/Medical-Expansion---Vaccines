@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef ParentName="RecipeBase_Vaccine_Basic">
+    <defName>Make_Vaccine_BloodRot</defName>
+    <label>make blood rot vaccine</label>
+    <description>Produce a blood rot vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making blood rot vaccine.</jobString>
+    <products>
+      <Vaccine_BloodRot>1</Vaccine_BloodRot>
+    </products>
+  </RecipeDef>
+</Defs>

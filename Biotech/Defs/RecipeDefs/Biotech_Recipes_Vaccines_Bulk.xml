@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef ParentName="RecipeBase_Vaccine_Basic_x5">
+    <defName>Make_Vaccine_InfantIllness_x5</defName>
+    <label>make infant illness vaccine x5</label>
+    <description>Produce five infant illness vaccine vials in a single batch. More efficient than crafting individually.</description>
+    <jobString>Making infant illness vaccines in bulk.</jobString>
+    <products><Vaccine_InfantIllness>5</Vaccine_InfantIllness></products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_Vaccine_Basic_x10">
+    <defName>Make_Vaccine_InfantIllness_x10</defName>
+    <label>make infant illness vaccine x10</label>
+    <description>Produce ten infant illness vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Making infant illness vaccines in bulk.</jobString>
+    <products><Vaccine_InfantIllness>10</Vaccine_InfantIllness></products>
+  </RecipeDef>
+</Defs>

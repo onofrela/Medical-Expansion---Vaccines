@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="AnimalVaccineVialBase" ParentName="VaccineBase_NeedsCold" Abstract="True">
+    <statBases>
+      <MarketValue>60</MarketValue>
+    </statBases>
+    <thingCategories>
+      <li>MEV_VaccinesIndustrial</li>
+    </thingCategories>
+    <ingestible>
+      <ingestCommandString>Administer animal vaccine</ingestCommandString>
+      <ingestReportString>administering an animal vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the animal vaccine.</ingestReportStringEat>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="AnimalVaccineVialBase">
+    <defName>AnimalVaccine_Scaria</defName>
+    <label>animal scaria vaccine</label>
+    <description>A veterinary vaccine formulated for animals. Protects against scaria, the virus that drives animals into a frenzied, aggressive state. Administer to valuable livestock to prevent them from going berserk. Must be kept refrigerated.\n\nRequires research: Animal Immunology.</description>
+    <graphicData>
+      <color>(0.85, 0.25, 0.15, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the scaria animal vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the scaria animal vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>AnimalVaccinated_Scaria</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.06</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="AnimalVaccineVialBase">
+    <defName>AnimalVaccine_Plague</defName>
+    <label>animal plague vaccine</label>
+    <description>A veterinary vaccine formulated for animals. Protects against the plague, a deadly bacterial infection that can devastate livestock. Must be kept refrigerated.\n\nRequires research: Animal Immunology.</description>
+    <graphicData>
+      <color>(0.55, 0.28, 0.42, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the plague animal vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the plague animal vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>AnimalVaccinated_Plague</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.06</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="AnimalVaccineVialBase">
+    <defName>AnimalVaccine_Flu</defName>
+    <label>animal flu vaccine</label>
+    <description>A veterinary vaccine formulated for animals. Protects against influenza, which can spread through animal populations and even jump to colonists. Must be kept refrigerated.\n\nRequires research: Animal Immunology.</description>
+    <graphicData>
+      <color>(0.88, 0.72, 0.08, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the flu animal vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the flu animal vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>AnimalVaccinated_Flu</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.06</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

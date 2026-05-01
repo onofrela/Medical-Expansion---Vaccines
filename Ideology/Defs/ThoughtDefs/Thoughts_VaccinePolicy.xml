@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThoughtDef>
+    <defName>VaccinePolicy_Required_Vaccinated</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>MedicalExpansionVaccines.ThoughtWorker_VaccinePolicy_Vaccinated</workerClass>
+    <stackedEffectMultiplier>1</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>minimally vaccinated</label>
+        <description>I have at least one vaccine, but I should do more to protect our community.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>mostly vaccinated</label>
+        <description>I have two vaccines. I am fulfilling my duty to keep the colony healthy.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>fully vaccinated</label>
+        <description>I have three or more vaccines. I am fully protected and doing my part.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>VaccinePolicy_Required_Unvaccinated</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>MedicalExpansionVaccines.ThoughtWorker_VaccinePolicy_Unvaccinated</workerClass>
+    <stackedEffectMultiplier>1</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>neglecting vaccination</label>
+        <description>I have no vaccines. I am a risk to myself and to everyone around me.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>VaccinePolicy_Required_ColonyUnvaccinated</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>MedicalExpansionVaccines.ThoughtWorker_VaccinePolicy_ColonyUnvaccinated</workerClass>
+    <stackedEffectMultiplier>1</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>unvaccinated members in colony</label>
+        <description>Someone in my colony neglects their vaccination duty. They endanger everyone.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>VaccinePolicy_Accepted_Vaccinated</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>MedicalExpansionVaccines.ThoughtWorker_VaccinePolicy_Vaccinated</workerClass>
+    <stackedEffectMultiplier>1</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>takes vaccines</label>
+        <description>I have a vaccine protecting me. An ounce of prevention is worth a pound of cure.</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+      <li>
+        <label>well vaccinated</label>
+        <description>I have two vaccines. Staying healthy keeps everyone safer.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>thoroughly vaccinated</label>
+        <description>I have three or more vaccines. I am doing everything right.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>VaccinePolicy_Disapproved_Vaccinated</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>MedicalExpansionVaccines.ThoughtWorker_VaccinePolicy_Vaccinated</workerClass>
+    <stackedEffectMultiplier>1</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>uncomfortable with vaccine</label>
+        <description>Something foreign was injected into my body. I do not like this feeling.</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>bothered by vaccines</label>
+        <description>I have two foreign substances running through my veins. This feels wrong.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+      <li>
+        <label>overloaded with vaccines</label>
+        <description>Three or more vaccines in my system. This is excessive and deeply uncomfortable.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>VaccinePolicy_Prohibited_Vaccinated</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>MedicalExpansionVaccines.ThoughtWorker_VaccinePolicy_Vaccinated</workerClass>
+    <stackedEffectMultiplier>1</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>tainted by a vaccine</label>
+        <description>They put something inside me. I feel violated, contaminated. This is an aberration.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+      <li>
+        <label>tainted by vaccines</label>
+        <description>Two foreign agents in my body. They are controlling me. I can feel it.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>deeply contaminated</label>
+        <description>Three or more vaccines. I am no longer myself. My body has been fully compromised.</description>
+        <baseMoodEffect>-9</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>VaccinePolicy_Prohibited_ColonyVaccinated</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>MedicalExpansionVaccines.ThoughtWorker_VaccinePolicy_ColonyVaccinated</workerClass>
+    <stackedEffectMultiplier>1</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>contaminated members in colony</label>
+        <description>Someone among us has submitted to vaccination. They have been defiled by the system.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>VaccinePolicy_Required_Social</defName>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <workerClass>MedicalExpansionVaccines.ThoughtWorker_VaccinePolicy_Required_Social</workerClass>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>unvaccinated liability</label>
+        <description>This person refuses vaccination. They put our whole community at risk.</description>
+        <baseOpinionOffset>-15</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>VaccinePolicy_Prohibited_Social</defName>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <workerClass>MedicalExpansionVaccines.ThoughtWorker_VaccinePolicy_Prohibited_Social</workerClass>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>contaminated by vaccines</label>
+        <description>This person has been contaminated by the system. They are no longer truly free.</description>
+        <baseOpinionOffset>-20</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>

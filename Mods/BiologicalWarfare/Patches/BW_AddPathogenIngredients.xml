@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[@Name="RecipeBase_Vaccine" or @Name="RecipeBase_Vaccine_x5" or @Name="RecipeBase_Vaccine_x10"]/fixedIngredientFilter/thingDefs</xpath>
+    <value>
+      <li>USH_FluPathogen</li>
+      <li>USH_PlaguePathogen</li>
+      <li>USH_ScariaPathogen</li>
+      <li>USH_MalariaPathogen</li>
+      <li>USH_SleepingSicknessPathogen</li>
+      <li>USH_InfectionPathogen</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Flu" or defName="Make_Vaccine_Flu_x5" or defName="Make_Vaccine_Flu_x10" or
+                        defName="Make_Vaccine_Plague" or defName="Make_Vaccine_Plague_x5" or defName="Make_Vaccine_Plague_x10" or
+                        defName="Make_Vaccine_Scaria" or defName="Make_Vaccine_Scaria_x5" or defName="Make_Vaccine_Scaria_x10" or
+                        defName="Make_Vaccine_Malaria" or defName="Make_Vaccine_Malaria_x5" or defName="Make_Vaccine_Malaria_x10" or
+                        defName="Make_Vaccine_SleepingSickness" or defName="Make_Vaccine_SleepingSickness_x5" or defName="Make_Vaccine_SleepingSickness_x10" or
+                        defName="Make_Vaccine_Infection" or defName="Make_Vaccine_Infection_x5" or defName="Make_Vaccine_Infection_x10"]/fixedIngredientFilter/categories/li[.="MeatRaw"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Flu"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+        <li><filter><thingDefs><li>USH_FluPathogen</li></thingDefs></filter><count>10</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Flu_x5"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>USH_FluPathogen</li></thingDefs></filter><count>50</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Flu_x10"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>20</count></li>
+        <li><filter><thingDefs><li>USH_FluPathogen</li></thingDefs></filter><count>100</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Plague"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+        <li><filter><thingDefs><li>USH_PlaguePathogen</li></thingDefs></filter><count>10</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Plague_x5"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>USH_PlaguePathogen</li></thingDefs></filter><count>50</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Plague_x10"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>20</count></li>
+        <li><filter><thingDefs><li>USH_PlaguePathogen</li></thingDefs></filter><count>100</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Scaria"]/ingredients</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>3</count></li>
+        <li><filter><thingDefs><li>USH_ScariaPathogen</li></thingDefs></filter><count>10</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Scaria_x5"]/ingredients</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>15</count></li>
+        <li><filter><thingDefs><li>USH_ScariaPathogen</li></thingDefs></filter><count>50</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Scaria_x10"]/ingredients</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>30</count></li>
+        <li><filter><thingDefs><li>USH_ScariaPathogen</li></thingDefs></filter><count>100</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Malaria"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+        <li><filter><thingDefs><li>USH_MalariaPathogen</li></thingDefs></filter><count>10</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Malaria_x5"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>USH_MalariaPathogen</li></thingDefs></filter><count>50</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Malaria_x10"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>20</count></li>
+        <li><filter><thingDefs><li>USH_MalariaPathogen</li></thingDefs></filter><count>100</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_SleepingSickness"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+        <li><filter><thingDefs><li>USH_SleepingSicknessPathogen</li></thingDefs></filter><count>10</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_SleepingSickness_x5"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>USH_SleepingSicknessPathogen</li></thingDefs></filter><count>50</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_SleepingSickness_x10"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>20</count></li>
+        <li><filter><thingDefs><li>USH_SleepingSicknessPathogen</li></thingDefs></filter><count>100</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Infection"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+        <li><filter><thingDefs><li>USH_InfectionPathogen</li></thingDefs></filter><count>10</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Infection_x5"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>5</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>USH_InfectionPathogen</li></thingDefs></filter><count>50</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="Make_Vaccine_Infection_x10"]</xpath>
+    <value>
+      <ingredients Inherit="False">
+        <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>10</count></li>
+        <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>20</count></li>
+        <li><filter><thingDefs><li>USH_InfectionPathogen</li></thingDefs></filter><count>100</count></li>
+      </ingredients>
+    </value>
+  </Operation>
+</Patch>

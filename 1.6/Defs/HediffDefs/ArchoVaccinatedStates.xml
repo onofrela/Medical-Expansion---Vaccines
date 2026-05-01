@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef Name="ArchoVaccinatedBase" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1.0</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <stages>
+      <li>
+        <label>permanent</label>
+      </li>
+    </stages>
+    <comps>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_Flu</defName>
+    <label>archo-vaccinated (flu)</label>
+    <description>This pawn has been permanently vaccinated against influenza by archotech nanotech. Their immune system will eliminate flu instantly and completely. This effect is permanent.</description>
+  </HediffDef>
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_Plague</defName>
+    <label>archo-vaccinated (plague)</label>
+    <description>This pawn has been permanently vaccinated against plague by archotech nanotech. Their immune system will eliminate the bacterial infection instantly and completely. This effect is permanent.</description>
+  </HediffDef>
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_Malaria</defName>
+    <label>archo-vaccinated (malaria)</label>
+    <description>This pawn has been permanently vaccinated against malaria by archotech nanotech. Their immune system will eliminate the mosquito-borne parasite instantly and completely. This effect is permanent.</description>
+  </HediffDef>
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_SleepingSickness</defName>
+    <label>archo-vaccinated (sleeping sickness)</label>
+    <description>This pawn has been permanently vaccinated against sleeping sickness by archotech nanotech. Their immune system will eliminate the insect-borne parasite instantly and completely. This effect is permanent.</description>
+  </HediffDef>
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_Scaria</defName>
+    <label>archo-vaccinated (scaria)</label>
+    <description>This pawn has been permanently vaccinated against scaria by archotech nanotech. Their immune system will eliminate the scaria virus instantly and completely. This effect is permanent.</description>
+  </HediffDef>
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_Infection</defName>
+    <label>archo-vaccinated (infection)</label>
+    <description>This pawn has been permanently vaccinated against wound infections by archotech nanotech. Their immune system will eliminate bacterial wound infections instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>WoundInfection</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_GutWorms</defName>
+    <label>archo-vaccinated (gut worms)</label>
+    <description>This pawn has been permanently vaccinated against gut worms by archotech nanotech. Their immune system will eliminate intestinal parasites instantly and completely. This effect is permanent.</description>
+  </HediffDef>
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_LungRot</defName>
+    <label>archo-vaccinated (lung rot)</label>
+    <description>This pawn has been permanently vaccinated against lung rot by archotech nanotech. Their immune system will eliminate the lung infection instantly and completely. This effect is permanent.</description>
+  </HediffDef>
+</Defs>

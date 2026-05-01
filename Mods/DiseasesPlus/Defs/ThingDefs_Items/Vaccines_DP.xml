@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Cybrarian - Diseases+ - Industrial tier vaccines -->
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DP_CommonCold</defName>
+    <label>common cold vaccine</label>
+    <description>A vial containing a common cold vaccine. When administered, it accelerates the pawn's immune response to this respiratory infection. Lasts ~60 days (1 year). Must be kept below freezing or it will degrade.\n\nRequires research: Basic Immunology.</description>
+    <graphicData>
+      <color>(0.52, 0.78, 0.95, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the common cold vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the common cold vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DP_CommonCold</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DP_Conjunctivitis</defName>
+    <label>conjunctivitis vaccine</label>
+    <description>A vial containing a conjunctivitis vaccine. When administered, it primes the immune system to clear this ocular infection before it reduces vision. Lasts ~90 days. Must be kept below freezing or it will degrade.\n\nRequires research: Bacterial Infection Control.</description>
+    <graphicData>
+      <color>(0.88, 0.38, 0.48, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the conjunctivitis vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the conjunctivitis vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DP_Conjunctivitis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DP_Otitis</defName>
+    <label>otitis vaccine</label>
+    <description>A vial containing an otitis vaccine. When administered, it primes the immune system to clear this ear infection before it causes hearing loss. Lasts ~90 days. Must be kept below freezing or it will degrade.\n\nRequires research: Bacterial Infection Control.</description>
+    <graphicData>
+      <color>(0.92, 0.60, 0.18, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the otitis vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the otitis vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DP_Otitis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DP_Tuberculosis</defName>
+    <label>tuberculosis vaccine</label>
+    <description>A vial containing a tuberculosis vaccine. When administered, it accelerates the pawn's immune response to suppress the bacterial lung infection before it becomes lethal. Lasts ~180 days (3 years). Must be kept below freezing or it will degrade.\n\nRequires research: Respiratory Medicine.</description>
+    <graphicData>
+      <color>(0.58, 0.35, 0.12, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the tuberculosis vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the tuberculosis vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DP_Tuberculosis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DP_Pneumonia</defName>
+    <label>pneumonia vaccine</label>
+    <description>A vial containing a pneumonia vaccine. When administered, it primes the immune system to resist this dangerous lung infection and prevent its cascading complications. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Respiratory Medicine.</description>
+    <graphicData>
+      <color>(0.38, 0.58, 0.88, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the pneumonia vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the pneumonia vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DP_Pneumonia</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DP_Sepsis</defName>
+    <label>anti-sepsis prophylactic</label>
+    <description>A vial containing a prophylactic anti-sepsis serum. When administered, it primes the immune system to prevent blood poisoning from taking hold. Lasts ~90 days. Must be kept below freezing or it will degrade.\n\nRequires research: Systemic Infection Control.</description>
+    <graphicData>
+      <color>(0.68, 0.10, 0.15, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the anti-sepsis prophylactic.</ingestReportString>
+      <ingestReportStringEat>administers the anti-sepsis prophylactic.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DP_Sepsis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DP_AcuteHepatitis</defName>
+    <label>acute hepatitis vaccine</label>
+    <description>A vial containing an acute hepatitis vaccine. When administered, it primes the immune system to accelerate recovery from this hepatic infection. Lasts ~90 days. Must be kept below freezing or it will degrade.\n\nRequires research: Systemic Infection Control.</description>
+    <graphicData>
+      <color>(0.72, 0.55, 0.12, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the acute hepatitis vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the acute hepatitis vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DP_AcuteHepatitis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_DP_Angina</defName>
+    <label>angina vaccine</label>
+    <description>A vial containing an angina (sore throat) vaccine. When administered, it primes the immune system to suppress this throat infection and prevent speech impairment. Lasts ~60 days (1 year). Must be kept below freezing or it will degrade.\n\nRequires research: Bacterial Infection Control.</description>
+    <graphicData>
+      <color>(0.85, 0.62, 0.72, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the angina vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the angina vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_DP_Angina</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.05</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.01</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+</Defs>

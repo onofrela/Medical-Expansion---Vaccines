@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef ParentName="RecipeBase_Vaccine_Basic">
+    <defName>Make_Vaccine_InfantIllness</defName>
+    <label>make infant illness vaccine</label>
+    <description>Produce a infant illness vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making infant illness vaccine.</jobString>
+    <products>
+      <Vaccine_InfantIllness>1</Vaccine_InfantIllness>
+    </products>
+  </RecipeDef>
+</Defs>

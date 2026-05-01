@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>//thingDefsToColor/li[.="USH_FluVaccine" or 
+                                .="USH_PlagueVaccine" or 
+                                .="USH_ScariaVaccine" or 
+                                .="USH_MalariaVaccine" or 
+                                .="USH_SleepingSicknessVaccine" or 
+                                .="USH_InfectionVaccine" or
+                                .="USH_NecroaVaccine"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>//researchProjectsDefsToFormat/li[.="USH_FluVaccineRes" or 
+                                             .="USH_PlagueVaccineRes" or 
+                                             .="USH_ScariaVaccineRes" or 
+                                             .="USH_MalariaVaccineRes" or 
+                                             .="USH_SleepingSicknessVaccineRes" or 
+                                             .="USH_InfectionVaccineRes" or
+                                             .="USH_NecroaVaccineRes"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>//vaccineResProjectDef</xpath>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//li[.="USH_FluVaccineRes"]</xpath>
+    <value><li>USH_FluOperationRes</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//li[.="USH_PlagueVaccineRes"]</xpath>
+    <value><li>USH_PlagueOperationRes</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//li[.="USH_ScariaVaccineRes"]</xpath>
+    <value><li>USH_ScariaOperationRes</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//li[.="USH_MalariaVaccineRes"]</xpath>
+    <value><li>USH_MalariaOperationRes</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//li[.="USH_SleepingSicknessVaccineRes"]</xpath>
+    <value><li>USH_SleepingSicknessOperationRes</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//li[.="USH_InfectionVaccineRes" or .="USH_InfectionOperationRes"]</xpath>
+    <value><li>USH_PathogenProductionRes</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//li[.="USH_NecroaVaccineRes"]</xpath>
+    <value><li>USH_NecroaOperationRes</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//researchPrerequisite[.="USH_FluVaccineRes"]</xpath>
+    <value><researchPrerequisite>USH_FluOperationRes</researchPrerequisite></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//researchPrerequisite[.="USH_PlagueVaccineRes"]</xpath>
+    <value><researchPrerequisite>USH_PlagueOperationRes</researchPrerequisite></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//researchPrerequisite[.="USH_ScariaVaccineRes"]</xpath>
+    <value><researchPrerequisite>USH_ScariaOperationRes</researchPrerequisite></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//researchPrerequisite[.="USH_MalariaVaccineRes"]</xpath>
+    <value><researchPrerequisite>USH_MalariaOperationRes</researchPrerequisite></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//researchPrerequisite[.="USH_SleepingSicknessVaccineRes"]</xpath>
+    <value><researchPrerequisite>USH_SleepingSicknessOperationRes</researchPrerequisite></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//researchPrerequisite[.="USH_InfectionVaccineRes" or .="USH_InfectionOperationRes"]</xpath>
+    <value><researchPrerequisite>USH_PathogenProductionRes</researchPrerequisite></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>//researchPrerequisite[.="USH_NecroaVaccineRes"]</xpath>
+    <value><researchPrerequisite>USH_NecroaOperationRes</researchPrerequisite></value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>//ThingDef[defName="USH_FluVaccine" or 
+                       defName="USH_PlagueVaccine" or 
+                       defName="USH_ScariaVaccine" or 
+                       defName="USH_MalariaVaccine" or 
+                       defName="USH_SleepingSicknessVaccine" or 
+                       defName="USH_InfectionVaccine" or
+                       defName="USH_NecroaVaccine"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>//ResearchProjectDef[defName="USH_FluVaccineRes" or 
+                               defName="USH_PlagueVaccineRes" or 
+                               defName="USH_ScariaVaccineRes" or 
+                               defName="USH_MalariaVaccineRes" or 
+                               defName="USH_SleepingSicknessVaccineRes" or 
+                               defName="USH_InfectionVaccineRes" or
+                               defName="USH_NecroaVaccineRes"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>//USH_BW.CombatDiseaseDef[defName="USH_Flu"]/thingDefsToColor</xpath>
+    <value><li>Vaccine_Flu</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>//USH_BW.CombatDiseaseDef[defName="USH_Plague"]/thingDefsToColor</xpath>
+    <value><li>Vaccine_Plague</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>//USH_BW.CombatDiseaseDef[defName="USH_Scaria"]/thingDefsToColor</xpath>
+    <value><li>Vaccine_Scaria</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>//USH_BW.CombatDiseaseDef[defName="USH_Malaria"]/thingDefsToColor</xpath>
+    <value><li>Vaccine_Malaria</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>//USH_BW.CombatDiseaseDef[defName="USH_SleepingSickness"]/thingDefsToColor</xpath>
+    <value><li>Vaccine_SleepingSickness</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>//USH_BW.CombatDiseaseDef[defName="USH_Infection"]/thingDefsToColor</xpath>
+    <value><li>Vaccine_Infection</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>//USH_BW.CombatDiseaseDef[defName="USH_Necroa"]/thingDefsToColor</xpath>
+    <value><li>Vaccine_Necroa</li></value>
+  </Operation>
+</Patch>

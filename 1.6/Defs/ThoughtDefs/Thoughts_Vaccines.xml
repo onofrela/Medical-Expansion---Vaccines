@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThoughtDef>
+    <defName>AntiVaccinatorVaccinated</defName>
+    <workerClass>MedicalExpansionVaccines.ThoughtWorker_AntiVaccinatorVaccinated</workerClass>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>vaccinated against my beliefs</label>
+        <description>I've been injected with who knows what. These vaccines are just a way to control people. I don't trust what they've put in me.</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>

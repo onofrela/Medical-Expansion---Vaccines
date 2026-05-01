@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ArchoVaccineVialBase">
+    <defName>ArchoVaccine_BloodRot</defName>
+    <label>archo-vaccine (blood rot)</label>
+    <description>An archotech-engineered vial containing a permanent blood rot vaccine. When administered, it permanently reprograms the pawn's immune system to eliminate blood rot. Protection never fades.\n\nCannot be crafted — must be obtained from traders or as a rare reward.</description>
+    <ingestible>
+      <ingestReportString>administering the archo blood rot vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the archo blood rot vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>ArchoVaccinated_BloodRot</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

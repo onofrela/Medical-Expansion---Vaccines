@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="VaccineVialBase">
+    <defName>Vaccine_BloodRot</defName>
+    <label>blood rot vaccine</label>
+    <description>A vial containing a blood rot vaccine. When administered, it accelerates the pawn's immune response to the blood rot infection. Lasts ~120 days (2 years). Must be kept below freezing or it will degrade.\n\nRequires research: Basic Immunology.</description>
+    <graphicData>
+      <color>(0.42, 0.09, 0.05, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the blood rot vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the blood rot vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>Vaccinated_BloodRot</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.08</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Allergic</hediffDef>
+          <baseProbability>0.02</baseProbability>
+          <baseSeverity>0.5</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

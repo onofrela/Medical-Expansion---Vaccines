@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef Name="RecipeBase_AnimalVaccine" Abstract="True">
+    <workSkill>Intellectual</workSkill>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Drug</soundWorking>
+    <researchPrerequisite>Research_AnimalImmunology</researchPrerequisite>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>VaccineLab</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>MeatRaw</li>
+          </categories>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Neutroamine</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>MeatRaw</li>
+      </categories>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>Neutroamine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_AnimalVaccine">
+    <defName>Make_AnimalVaccine_Flu</defName>
+    <label>make animal flu vaccine</label>
+    <description>Produce a flu vaccine formulated for animals. Must be kept frozen after crafting.</description>
+    <jobString>Making animal flu vaccine.</jobString>
+    <workAmount>1200</workAmount>
+    <skillRequirements>
+      <Intellectual>4</Intellectual>
+    </skillRequirements>
+    <products>
+      <AnimalVaccine_Flu>1</AnimalVaccine_Flu>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_AnimalVaccine">
+    <defName>Make_AnimalVaccine_Plague</defName>
+    <label>make animal plague vaccine</label>
+    <description>Produce a plague vaccine formulated for animals. Must be kept frozen after crafting.</description>
+    <jobString>Making animal plague vaccine.</jobString>
+    <workAmount>1200</workAmount>
+    <skillRequirements>
+      <Intellectual>4</Intellectual>
+    </skillRequirements>
+    <products>
+      <AnimalVaccine_Plague>1</AnimalVaccine_Plague>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_AnimalVaccine">
+    <defName>Make_AnimalVaccine_Scaria</defName>
+    <label>make animal scaria vaccine</label>
+    <description>Produce a scaria vaccine formulated for animals. Must be kept frozen after crafting.</description>
+    <jobString>Making animal scaria vaccine.</jobString>
+    <workAmount>1400</workAmount>
+    <skillRequirements>
+      <Intellectual>5</Intellectual>
+    </skillRequirements>
+    <products>
+      <AnimalVaccine_Scaria>1</AnimalVaccine_Scaria>
+    </products>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>zal.morearchotechgarbage</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/RecipeDef[defName="Make_ArchoVaccine_Mechanites"]/ingredients</xpath>
+          <value>
+            <li>
+              <filter><thingDefs><li>NanoNeutralizer_MetalhorrorImplant</li></thingDefs></filter>
+              <count>1</count>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/RecipeDef[defName="Make_ArchoVaccine_Mechanites"]/fixedIngredientFilter/thingDefs</xpath>
+          <value>
+            <li>NanoNeutralizer_MetalhorrorImplant</li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/RecipeDef[defName="Make_ArchoVaccine_Mechanites"]/description</xpath>
+          <value>
+            <description>Combine both mechanite nano-shields and a metalhorror implant mechanite neutraliser into a permanent archotech override payload using archotech scrap.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

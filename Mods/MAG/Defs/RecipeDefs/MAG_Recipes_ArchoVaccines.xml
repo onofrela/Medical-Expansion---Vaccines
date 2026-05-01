@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef Name="ArchoVaccineCraftingBase" Abstract="True">
+    <workSkill>Crafting</workSkill>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workAmount>40000</workAmount>
+    <jobString>Making archo-vaccine.</jobString>
+    <researchPrerequisite>ArchoTechTierOne</researchPrerequisite>
+    <recipeUsers>
+      <li>ArchBench</li>
+    </recipeUsers>
+    <skillRequirements>
+      <Crafting>14</Crafting>
+    </skillRequirements>
+    <soundWorking>Recipe_Machining</soundWorking>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase">
+    <defName>Make_ArchoVaccine_Flu</defName>
+    <label>make archo-vaccine (flu)</label>
+    <description>Upgrade a flu nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (flu).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_Flu</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_Flu</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_Flu>1</ArchoVaccine_Flu>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase">
+    <defName>Make_ArchoVaccine_Plague</defName>
+    <label>make archo-vaccine (plague)</label>
+    <description>Upgrade a plague nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (plague).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_Plague</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_Plague</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_Plague>1</ArchoVaccine_Plague>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase">
+    <defName>Make_ArchoVaccine_Malaria</defName>
+    <label>make archo-vaccine (malaria)</label>
+    <description>Upgrade a malaria nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (malaria).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_Malaria</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_Malaria</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_Malaria>1</ArchoVaccine_Malaria>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase">
+    <defName>Make_ArchoVaccine_SleepingSickness</defName>
+    <label>make archo-vaccine (sleeping sickness)</label>
+    <description>Upgrade a sleeping sickness nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (sleeping sickness).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_SleepingSickness</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_SleepingSickness</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_SleepingSickness>1</ArchoVaccine_SleepingSickness>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase">
+    <defName>Make_ArchoVaccine_Scaria</defName>
+    <label>make archo-vaccine (scaria)</label>
+    <description>Upgrade a scaria nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (scaria).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_Scaria</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_Scaria</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_Scaria>1</ArchoVaccine_Scaria>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase">
+    <defName>Make_ArchoVaccine_Infection</defName>
+    <label>make archo-vaccine (infection)</label>
+    <description>Upgrade an infection nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (infection).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_Infection</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_Infection</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_Infection>1</ArchoVaccine_Infection>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase">
+    <defName>Make_ArchoVaccine_GutWorms</defName>
+    <label>make archo-vaccine (gut worms)</label>
+    <description>Upgrade a gut worms nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (gut worms).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_GutWorms</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_GutWorms</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_GutWorms>1</ArchoVaccine_GutWorms>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase">
+    <defName>Make_ArchoVaccine_LungRot</defName>
+    <label>make archo-vaccine (lung rot)</label>
+    <description>Upgrade a lung rot nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (lung rot).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_LungRot</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_LungRot</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_LungRot>1</ArchoVaccine_LungRot>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase">
+    <defName>Make_ArchoVaccine_Mechanites</defName>
+    <label>make archo-trojan (mechanite override)</label>
+    <description>Combine both fibrous and sensory nano-shields into a permanent archotech mechanite override payload using archotech scrap.</description>
+    <jobString>Making archo-trojan (mechanite override).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_FibrousMechanites</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_SensoryMechanites</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_FibrousMechanites</li>
+        <li>NanoVaccine_SensoryMechanites</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_Mechanites>1</ArchoVaccine_Mechanites>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" mayRequire="Ludeon.RimWorld.Biotech">
+    <defName>Make_ArchoVaccine_InfantIllness</defName>
+    <label>make archo-vaccine (infant illness)</label>
+    <description>Upgrade an infant illness nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (infant illness).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_InfantIllness</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_InfantIllness</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_InfantIllness>1</ArchoVaccine_InfantIllness>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" mayRequire="Ludeon.RimWorld.Royalty">
+    <defName>Make_ArchoVaccine_BloodRot</defName>
+    <label>make archo-vaccine (blood rot)</label>
+    <description>Upgrade a blood rot nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (blood rot).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_BloodRot</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_BloodRot</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_BloodRot>1</ArchoVaccine_BloodRot>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="ArchoVaccineCraftingBase" mayRequire="ushanka.necroaarchovirus">
+    <defName>Make_ArchoVaccine_Necroa</defName>
+    <label>make archo-vaccine (necroa)</label>
+    <description>Upgrade a necroa nano-vaccine into a permanent archotech version using archotech scrap.</description>
+    <jobString>Making archo-vaccine (necroa).</jobString>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>NanoVaccine_Necroa</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ArchotechScrap</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NanoVaccine_Necroa</li>
+        <li>ArchotechScrap</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ArchoVaccine_Necroa>1</ArchoVaccine_Necroa>
+    </products>
+  </RecipeDef>
+
+</Defs>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchTabDef>
+    <defName>Immunology</defName>
+    <label>Immunology</label>
+  </ResearchTabDef>
+  <ResearchProjectDef>
+    <defName>Research_BasicImmunology</defName>
+    <label>basic immunology</label>
+    <description>Study the fundamental principles of the immune system. Develop techniques to culture weakened pathogens and stimulate preventive immune responses. Unlocks flu, plague, and wound infection vaccines.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>DrugProduction</li>
+    </prerequisites>
+    <researchViewX>1</researchViewX>
+    <researchViewY>2</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Research_TropicalPathogens</defName>
+    <label>tropical pathogens</label>
+    <description>Expand vaccine research to cover parasitic diseases common in tropical and jungle biomes. Develop specialized vaccines against vector-borne parasites and gut parasites. Unlocks malaria, sleeping sickness, gut worms, and lung rot vaccines.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_BasicImmunology</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+    <researchViewY>2</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Research_AggressiveViral</defName>
+    <label>aggressive viral pathogens</label>
+    <description>Study viruses that turn animals and pawns into feral, aggressive threats. Develop vaccines to protect your colonists from scaria, a highly contagious disease spread through animal attacks. Unlocks scaria vaccine.</description>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_BasicImmunology</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+    <researchViewY>0</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Research_AnimalImmunology</defName>
+    <label>animal immunology</label>
+    <description>Apply immunological principles to veterinary medicine. Develop vaccines specially formulated for animal physiology to protect your livestock and pets from deadly diseases. Unlocks animal vaccines for scaria, plague, and flu.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_BasicImmunology</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+    <researchViewY>4</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Research_AdvMolecularVirology</defName>
+    <label>advanced molecular virology</label>
+    <description>Push vaccine technology to its limit using nano-scale engineering. Program nanobots to identify and neutralize specific pathogens almost instantly, providing near-total protection. Unlocks nano-vaccines for all diseases.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>Research_TropicalPathogens</li>
+      <li>Research_AggressiveViral</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>5</researchViewX>
+    <researchViewY>2</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Research_MechaniteBiology</defName>
+    <label>mechanite biology</label>
+    <description>Develop an understanding of the mechanite organisms that infest human bodies. Engineer counter-nanobot swarms capable of detecting, deactivating, and reprogramming hostile mechanites. Unlocks nano-shields and nano-neutralisers for fibrous and sensory mechanites.</description>
+    <baseCost>3500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>Research_AdvMolecularVirology</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>7</researchViewX>
+    <researchViewY>2</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+</Defs>

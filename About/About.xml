@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Medical Expansion - Vaccines</name>
+    <author>Onofre</author>
+    <packageId>onofre150.me.vaccines</packageId>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ushanka.BiologicalWarfare</li>
+        <li>lts.MSMD</li>
+    </loadAfter>
+    <url>https://github.com/onofrela/Medical-Expansion---Vaccines</url>
+    <description>
+&lt;color=#5DADE2&gt;&lt;b&gt;Medical Expansion — Vaccines&lt;/b&gt;&lt;/color&gt;
+Tired of losing a colonist to plague because your doctor stopped to eat a meal? Late-game colony, full of bionics and glitterworld meds, and a common flu wipes out half your base? &lt;b&gt;This mod adds vaccines.&lt;/b&gt;
+Research, craft them at the Drug Lab, toss them into the Drug Schedule, and forget diseases ever existed. The better your crafter, the longer the protection lasts. A Legendary batch covers twice as long as a Normal one.
+&lt;color=#F39C12&gt;&lt;b&gt;━━━━━━ VACCINES ━━━━━━&lt;/b&gt;&lt;/color&gt;
+&lt;color=#2ECC71&gt;► Normal vaccines (Industrial):&lt;/color&gt; Flu · Plague · Malaria · Sleeping Sickness · Scaria · Infection · Gut Worms · Lung Rot
+&lt;color=#9B59B6&gt;► Nano-vaccines (Spacer):&lt;/color&gt; all of the above, near-instant immunity, no cold storage needed
+&lt;color=#E67E22&gt;► Animal vaccines:&lt;/color&gt; Scaria · Plague · Flu — assign via Animal Drug Policy
+&lt;color=#F39C12&gt;&lt;b&gt;━━━━━━ FEATURES ━━━━━━&lt;/b&gt;&lt;/color&gt;
+&lt;b&gt;Drug Schedule integration&lt;/b&gt; — vaccines show up in the Drug Policy tab; colonists and animals get dosed automatically on a timer
+&lt;b&gt;Quality matters&lt;/b&gt; — crafting skill affects protection duration (Awful: ~60 days → Legendary: ~200 days) and adverse effect risk
+&lt;b&gt;Adverse effects&lt;/b&gt; — small chance of mild soreness or allergic reaction; lower quality batches are riskier
+&lt;b&gt;Anti-vaccinator trait&lt;/b&gt; — for the memes. Some colonists don't trust needles, and being vaccinated makes them miserable: "how tf u dare to let the government put microchips on ur body?"
+&lt;color=#5DADE2&gt;► github.com/onofrela/Medical-Expansion---Vaccines&lt;/color&gt;
+    </description>
+</ModMetaData>

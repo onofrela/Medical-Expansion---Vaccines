@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/HediffDef[defName="ArchoVaccinated_Flu"]</xpath>
+    <value>
+      <stages Inherit="False">
+        <li>
+          <label>permanent</label>
+          <makeImmuneTo><li>Flu</li></makeImmuneTo>
+        </li>
+      </stages>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/HediffDef[defName="ArchoVaccinated_Plague"]</xpath>
+    <value>
+      <stages Inherit="False">
+        <li>
+          <label>permanent</label>
+          <makeImmuneTo><li>Plague</li></makeImmuneTo>
+        </li>
+      </stages>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/HediffDef[defName="ArchoVaccinated_Scaria"]</xpath>
+    <value>
+      <stages Inherit="False">
+        <li>
+          <label>permanent</label>
+          <makeImmuneTo>
+            <li>Scaria</li>
+            <li>USH_DevelopingScaria</li>
+          </makeImmuneTo>
+        </li>
+      </stages>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/HediffDef[defName="ArchoVaccinated_Malaria"]</xpath>
+    <value>
+      <stages Inherit="False">
+        <li>
+          <label>permanent</label>
+          <makeImmuneTo><li>Malaria</li></makeImmuneTo>
+        </li>
+      </stages>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/HediffDef[defName="ArchoVaccinated_SleepingSickness"]</xpath>
+    <value>
+      <stages Inherit="False">
+        <li>
+          <label>permanent</label>
+          <makeImmuneTo><li>SleepingSickness</li></makeImmuneTo>
+        </li>
+      </stages>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/HediffDef[defName="ArchoVaccinated_Infection"]</xpath>
+    <value>
+      <stages Inherit="False">
+        <li>
+          <label>permanent</label>
+          <makeImmuneTo><li>WoundInfection</li></makeImmuneTo>
+        </li>
+      </stages>
+    </value>
+  </Operation>
+</Patch>

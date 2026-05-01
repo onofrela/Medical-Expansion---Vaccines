@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_BloodRot</defName>
+    <label>vaccinated (blood rot)</label>
+    <description>This pawn has been vaccinated against blood rot. Their immune system will combat the blood infection significantly faster than normal.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>3.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <nonImmunityTickMultiplier>0.05</nonImmunityTickMultiplier>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_BloodRot</defName>
+    <label>nano-vaccinated (blood rot)</label>
+    <description>This pawn has been treated with a nano-vaccine against blood rot. Engineered nanobots provide near-instant immune response to the blood infection.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>250.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <nonImmunityTickMultiplier>0.002</nonImmunityTickMultiplier>
+        <linkedDiseaseDefName>BloodRot</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+</Defs>

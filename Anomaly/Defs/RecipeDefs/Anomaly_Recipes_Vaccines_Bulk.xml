@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef ParentName="RecipeBase_MechaniteShield_x5">
+    <defName>Make_NanoVaccine_MetalhorrorImplant_x5</defName>
+    <label>make metalhorror implant nano-vaccine x5</label>
+    <description>Synthesise five metalhorror implant nano-vaccine vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing metalhorror implant nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_MetalhorrorImplant>5</NanoVaccine_MetalhorrorImplant></products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_MechaniteShield_x10">
+    <defName>Make_NanoVaccine_MetalhorrorImplant_x10</defName>
+    <label>make metalhorror implant nano-vaccine x10</label>
+    <description>Synthesise ten metalhorror implant nano-vaccine vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing metalhorror implant nano-vaccines in bulk.</jobString>
+    <products><NanoVaccine_MetalhorrorImplant>10</NanoVaccine_MetalhorrorImplant></products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_MechaniteNeutralizer_x5">
+    <defName>Make_NanoNeutralizer_MetalhorrorImplant_x5</defName>
+    <label>make metalhorror implant mechanite neutraliser x5</label>
+    <description>Synthesise five metalhorror implant mechanite neutraliser vials in a single batch. More efficient than individual synthesis.</description>
+    <jobString>Synthesizing metalhorror implant mechanite neutralisers in bulk.</jobString>
+    <products><NanoNeutralizer_MetalhorrorImplant>5</NanoNeutralizer_MetalhorrorImplant></products>
+  </RecipeDef>
+  <RecipeDef ParentName="RecipeBase_MechaniteNeutralizer_x10">
+    <defName>Make_NanoNeutralizer_MetalhorrorImplant_x10</defName>
+    <label>make metalhorror implant mechanite neutraliser x10</label>
+    <description>Synthesise ten metalhorror implant mechanite neutraliser vials in a single batch. Maximum batch efficiency.</description>
+    <jobString>Synthesizing metalhorror implant mechanite neutralisers in bulk.</jobString>
+    <products><NanoNeutralizer_MetalhorrorImplant>10</NanoNeutralizer_MetalhorrorImplant></products>
+  </RecipeDef>
+</Defs>

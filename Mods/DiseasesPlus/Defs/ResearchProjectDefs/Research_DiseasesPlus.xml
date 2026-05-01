@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Cybrarian - Diseases+ compatibility: new research nodes -->
+
+  <ResearchProjectDef>
+    <defName>Research_BacterialInfectionControl_DP</defName>
+    <label>bacterial infection control</label>
+    <description>Study common localized bacterial and viral infections affecting the eyes and ears. Develop preventive vaccines against conjunctivitis and otitis before they cause permanent sensory damage. Unlocks conjunctivitis and otitis vaccines.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_BasicImmunology</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+    <researchViewY>6</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Research_RespiratoryMedicine_DP</defName>
+    <label>respiratory medicine</label>
+    <description>Expand infection control to target serious lower respiratory tract infections. Develop vaccines against tuberculosis and pneumonia, two lethal pulmonary diseases capable of causing cascading complications. Unlocks tuberculosis, pneumonia, and common cold vaccines.</description>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_BacterialInfectionControl_DP</li>
+    </prerequisites>
+    <researchViewX>5</researchViewX>
+    <researchViewY>6</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Research_SystemicInfectionControl_DP</defName>
+    <label>systemic infection control</label>
+    <description>Develop a prophylactic serum that primes the body's immune defenses against blood poisoning. When administered before onset, the immune system can prevent sepsis from establishing. Unlocks sepsis vaccine.</description>
+    <baseCost>1600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Research_RespiratoryMedicine_DP</li>
+    </prerequisites>
+    <researchViewX>7</researchViewX>
+    <researchViewY>6</researchViewY>
+    <tab>Immunology</tab>
+  </ResearchProjectDef>
+
+</Defs>

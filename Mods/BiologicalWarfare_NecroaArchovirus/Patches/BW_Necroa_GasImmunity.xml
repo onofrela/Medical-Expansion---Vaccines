@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/HediffDef[defName="ArchoVaccinated_Necroa"]</xpath>
+    <value>
+      <stages Inherit="False">
+        <li>
+          <label>permanent</label>
+          <makeImmuneTo><li>USH_Necroa</li></makeImmuneTo>
+        </li>
+      </stages>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/RecipeDef[@Name="RecipeBase_Vaccine" or @Name="RecipeBase_Vaccine_x5" or @Name="RecipeBase_Vaccine_x10"]/fixedIngredientFilter/thingDefs</xpath>
+    <value>
+      <li>USH_NecroaPathogen</li>
+    </value>
+  </Operation>
+</Patch>

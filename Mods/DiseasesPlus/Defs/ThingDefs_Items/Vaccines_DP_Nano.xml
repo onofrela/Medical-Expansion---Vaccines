@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Cybrarian - Diseases+ - Nano tier vaccines -->
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DP_CommonCold</defName>
+    <label>nano-vaccine (common cold)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the common cold virus. When administered, provides near-instant suppression of the respiratory infection. Lasts ~60 days (1 year). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.72, 0.90, 0.98, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the common cold nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the common cold nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DP_CommonCold</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DP_Conjunctivitis</defName>
+    <label>nano-vaccine (conjunctivitis)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize conjunctivitis. When administered, provides near-instant suppression of this ocular infection. Lasts ~90 days. No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.95, 0.58, 0.65, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the conjunctivitis nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the conjunctivitis nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DP_Conjunctivitis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DP_Otitis</defName>
+    <label>nano-vaccine (otitis)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize otitis. When administered, provides near-instant suppression of this ear infection. Lasts ~90 days. No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.98, 0.75, 0.40, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the otitis nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the otitis nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DP_Otitis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DP_Tuberculosis</defName>
+    <label>nano-vaccine (tuberculosis)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize tuberculosis bacteria. When administered, provides near-instant suppression of the bacterial lung infection. Lasts ~180 days (3 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.75, 0.55, 0.32, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the tuberculosis nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the tuberculosis nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DP_Tuberculosis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DP_Pneumonia</defName>
+    <label>nano-vaccine (pneumonia)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the pneumonia pathogen. When administered, provides near-instant suppression of the pulmonary infection. Lasts ~120 days (2 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.60, 0.75, 0.95, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the pneumonia nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the pneumonia nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DP_Pneumonia</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DP_Sepsis</defName>
+    <label>nano-prophylactic (sepsis)</label>
+    <description>A vial of engineered nanobots that patrol the bloodstream and neutralize bacterial proliferation before it becomes systemic sepsis. Lasts ~90 days. No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.85, 0.32, 0.35, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the sepsis nano-prophylactic.</ingestReportString>
+      <ingestReportStringEat>administers the sepsis nano-prophylactic.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DP_Sepsis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DP_AcuteHepatitis</defName>
+    <label>nano-vaccine (acute hepatitis)</label>
+    <description>A vial of engineered nanobots calibrated to suppress the acute hepatitis infection. When administered, provides near-instant recovery from this hepatic condition. Lasts ~90 days. No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.88, 0.72, 0.30, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the acute hepatitis nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the acute hepatitis nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DP_AcuteHepatitis</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_DP_Angina</defName>
+    <label>nano-vaccine (angina)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the angina throat infection. When administered, provides near-instant suppression of this condition. Lasts ~60 days (1 year). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.95, 0.75, 0.82, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the angina nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the angina nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_DP_Angina</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+</Defs>

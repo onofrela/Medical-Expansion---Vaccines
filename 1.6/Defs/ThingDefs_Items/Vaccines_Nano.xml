@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="NanoVaccineVialBase" ParentName="VaccineBase_WithQuality" Abstract="True">
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Health/NanoVaccine</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>600</MarketValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>MEV_VaccinesNano</li>
+    </thingCategories>
+    <ingestible>
+      <ingestCommandString>Administer nano-vaccine</ingestCommandString>
+      <ingestReportString>administering a nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the nano-vaccine.</ingestReportStringEat>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_Flu</defName>
+    <label>nano-vaccine (flu)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize influenza. When administered, provides near-instant immune response to flu. Lasts ~60 days (1 year). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.98, 0.90, 0.50, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the flu nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the flu nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_Flu</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_Plague</defName>
+    <label>nano-vaccine (plague)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize plague bacteria. When administered, provides near-instant immune response to plague. Lasts ~120 days (2 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.78, 0.55, 0.65, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the plague nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the plague nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_Plague</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_Malaria</defName>
+    <label>nano-vaccine (malaria)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the malaria parasite. When administered, provides near-instant immune response to malaria. Lasts ~120 days (2 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.80, 0.65, 0.55, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the malaria nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the malaria nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_Malaria</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_SleepingSickness</defName>
+    <label>nano-vaccine (sleeping sickness)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the sleeping sickness parasite. When administered, provides near-instant immune response. Lasts ~120 days (2 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.35, 0.82, 0.65, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the sleeping sickness nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the sleeping sickness nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_SleepingSickness</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_Scaria</defName>
+    <label>nano-vaccine (scaria)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the scaria virus. When administered, provides near-instant immune response to scaria. Lasts ~120 days (2 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.88, 0.42, 0.48, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the scaria nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the scaria nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_Scaria</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_Infection</defName>
+    <label>nano-vaccine (infection)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize wound infection bacteria. When administered, provides near-instant immune response to wound infections. Lasts ~60 days (1 year). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.70, 0.78, 0.55, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the infection nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the infection nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_Infection</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_GutWorms</defName>
+    <label>nano-vaccine (gut worms)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize intestinal parasites. When administered, provides near-instant immune response to gut worms. Lasts ~120 days (2 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.60, 0.78, 0.35, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the gut worms nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the gut worms nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_GutWorms</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+  <ThingDef ParentName="NanoVaccineVialBase">
+    <defName>NanoVaccine_LungRot</defName>
+    <label>nano-vaccine (lung rot)</label>
+    <description>A vial of engineered nanobots calibrated to neutralize the lung rot pathogen. When administered, provides near-instant immune response to lung rot. Lasts ~120 days (2 years). No cold storage required.\n\nRequires research: Advanced Molecular Virology.</description>
+    <graphicData>
+      <color>(0.72, 0.52, 0.28, 1)</color>
+    </graphicData>
+    <ingestible>
+      <ingestReportString>administering the lung rot nano-vaccine.</ingestReportString>
+      <ingestReportStringEat>administers the lung rot nano-vaccine.</ingestReportStringEat>
+      <outcomeDoers>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffByQuality">
+          <hediffDef>NanoVaccinated_LungRot</hediffDef>
+          <baseSeverity>1.0</baseSeverity>
+        </li>
+        <li Class="MedicalExpansionVaccines.IngestionOutcomeDoer_GiveHediffChanceByQuality">
+          <hediffDef>VaccineReaction_Mild</hediffDef>
+          <baseProbability>0.03</baseProbability>
+          <baseSeverity>0.4</baseSeverity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>

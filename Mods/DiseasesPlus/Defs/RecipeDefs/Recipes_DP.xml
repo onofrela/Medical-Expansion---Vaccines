@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Cybrarian - Diseases+ - recipe bases for new research tiers -->
+
+  <RecipeDef Name="RecipeBase_Vaccine_BacterialControl_DP" ParentName="RecipeBase_Vaccine" Abstract="True">
+    <workAmount>1000</workAmount>
+    <researchPrerequisite>Research_BacterialInfectionControl_DP</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>4</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_RespiratoryMedicine_DP" ParentName="RecipeBase_Vaccine" Abstract="True">
+    <workAmount>1400</workAmount>
+    <researchPrerequisite>Research_RespiratoryMedicine_DP</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>5</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef Name="RecipeBase_Vaccine_SystemicControl_DP" ParentName="RecipeBase_Vaccine" Abstract="True">
+    <workAmount>1600</workAmount>
+    <researchPrerequisite>Research_SystemicInfectionControl_DP</researchPrerequisite>
+    <skillRequirements>
+      <Intellectual>6</Intellectual>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+      <li><filter><categories><li>MeatRaw</li></categories></filter><count>5</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>MeatRaw</li></categories>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>Neutroamine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- ===== INDUSTRIAL RECIPES ===== -->
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_Basic">
+    <defName>Make_Vaccine_DP_CommonCold</defName>
+    <label>make common cold vaccine</label>
+    <description>Produce a common cold vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making common cold vaccine.</jobString>
+    <products><Vaccine_DP_CommonCold>1</Vaccine_DP_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_BacterialControl_DP">
+    <defName>Make_Vaccine_DP_Conjunctivitis</defName>
+    <label>make conjunctivitis vaccine</label>
+    <description>Produce a conjunctivitis vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making conjunctivitis vaccine.</jobString>
+    <products><Vaccine_DP_Conjunctivitis>1</Vaccine_DP_Conjunctivitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_BacterialControl_DP">
+    <defName>Make_Vaccine_DP_Otitis</defName>
+    <label>make otitis vaccine</label>
+    <description>Produce an otitis vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making otitis vaccine.</jobString>
+    <products><Vaccine_DP_Otitis>1</Vaccine_DP_Otitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryMedicine_DP">
+    <defName>Make_Vaccine_DP_Tuberculosis</defName>
+    <label>make tuberculosis vaccine</label>
+    <description>Produce a tuberculosis vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making tuberculosis vaccine.</jobString>
+    <products><Vaccine_DP_Tuberculosis>1</Vaccine_DP_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_RespiratoryMedicine_DP">
+    <defName>Make_Vaccine_DP_Pneumonia</defName>
+    <label>make pneumonia vaccine</label>
+    <description>Produce a pneumonia vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making pneumonia vaccine.</jobString>
+    <products><Vaccine_DP_Pneumonia>1</Vaccine_DP_Pneumonia></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_SystemicControl_DP">
+    <defName>Make_Vaccine_DP_Sepsis</defName>
+    <label>make anti-sepsis prophylactic</label>
+    <description>Produce an anti-sepsis prophylactic vial. Must be kept frozen after crafting.</description>
+    <jobString>Making anti-sepsis prophylactic.</jobString>
+    <products><Vaccine_DP_Sepsis>1</Vaccine_DP_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_BacterialControl_DP">
+    <defName>Make_Vaccine_DP_Angina</defName>
+    <label>make angina vaccine</label>
+    <description>Produce an angina vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making angina vaccine.</jobString>
+    <products><Vaccine_DP_Angina>1</Vaccine_DP_Angina></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_Vaccine_SystemicControl_DP">
+    <defName>Make_Vaccine_DP_AcuteHepatitis</defName>
+    <label>make acute hepatitis vaccine</label>
+    <description>Produce an acute hepatitis vaccine vial. Must be kept frozen after crafting.</description>
+    <jobString>Making acute hepatitis vaccine.</jobString>
+    <products><Vaccine_DP_AcuteHepatitis>1</Vaccine_DP_AcuteHepatitis></products>
+  </RecipeDef>
+
+  <!-- ===== NANO RECIPES ===== -->
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DP_CommonCold</defName>
+    <label>make common cold nano-vaccine</label>
+    <description>Synthesize a common cold nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing common cold nano-vaccine.</jobString>
+    <products><NanoVaccine_DP_CommonCold>1</NanoVaccine_DP_CommonCold></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DP_Conjunctivitis</defName>
+    <label>make conjunctivitis nano-vaccine</label>
+    <description>Synthesize a conjunctivitis nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing conjunctivitis nano-vaccine.</jobString>
+    <products><NanoVaccine_DP_Conjunctivitis>1</NanoVaccine_DP_Conjunctivitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DP_Otitis</defName>
+    <label>make otitis nano-vaccine</label>
+    <description>Synthesize an otitis nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing otitis nano-vaccine.</jobString>
+    <products><NanoVaccine_DP_Otitis>1</NanoVaccine_DP_Otitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DP_Tuberculosis</defName>
+    <label>make tuberculosis nano-vaccine</label>
+    <description>Synthesize a tuberculosis nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing tuberculosis nano-vaccine.</jobString>
+    <products><NanoVaccine_DP_Tuberculosis>1</NanoVaccine_DP_Tuberculosis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DP_Pneumonia</defName>
+    <label>make pneumonia nano-vaccine</label>
+    <description>Synthesize a pneumonia nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing pneumonia nano-vaccine.</jobString>
+    <products><NanoVaccine_DP_Pneumonia>1</NanoVaccine_DP_Pneumonia></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DP_Sepsis</defName>
+    <label>make sepsis nano-prophylactic</label>
+    <description>Synthesize a sepsis nano-prophylactic using advanced nanobot technology.</description>
+    <jobString>Synthesizing sepsis nano-prophylactic.</jobString>
+    <products><NanoVaccine_DP_Sepsis>1</NanoVaccine_DP_Sepsis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DP_AcuteHepatitis</defName>
+    <label>make acute hepatitis nano-vaccine</label>
+    <description>Synthesize an acute hepatitis nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing acute hepatitis nano-vaccine.</jobString>
+    <products><NanoVaccine_DP_AcuteHepatitis>1</NanoVaccine_DP_AcuteHepatitis></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="RecipeBase_NanoVaccine">
+    <defName>Make_NanoVaccine_DP_Angina</defName>
+    <label>make angina nano-vaccine</label>
+    <description>Synthesize an angina nano-vaccine using advanced nanobot technology.</description>
+    <jobString>Synthesizing angina nano-vaccine.</jobString>
+    <products><NanoVaccine_DP_Angina>1</NanoVaccine_DP_Angina></products>
+  </RecipeDef>
+
+</Defs>

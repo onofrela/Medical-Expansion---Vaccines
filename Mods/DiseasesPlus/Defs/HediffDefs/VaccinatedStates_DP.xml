@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- ===== INDUSTRIAL TIER ===== -->
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DP_CommonCold</defName>
+    <label>vaccinated (common cold)</label>
+    <description>This pawn has been vaccinated against the common cold. Their immune system will fight off the respiratory infection significantly faster than normal. Lasts ~60 days (1 year).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_CommonCold</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DP_Conjunctivitis</defName>
+    <label>vaccinated (conjunctivitis)</label>
+    <description>This pawn has been vaccinated against conjunctivitis. Their immune system will suppress this ocular infection before it reduces vision. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Conjunctivitis</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DP_Otitis</defName>
+    <label>vaccinated (otitis)</label>
+    <description>This pawn has been vaccinated against otitis. Their immune system will suppress this ear infection before it causes hearing loss. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Otitis</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DP_Tuberculosis</defName>
+    <label>vaccinated (tuberculosis)</label>
+    <description>This pawn has been vaccinated against tuberculosis. Their immune system will suppress the bacterial lung infection significantly faster than normal. Lasts ~180 days (3 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00556</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Tuberculosis</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DP_Pneumonia</defName>
+    <label>vaccinated (pneumonia)</label>
+    <description>This pawn has been vaccinated against pneumonia. Their immune system will suppress this dangerous lung infection before it causes pulmonary edema or pneumothorax. Lasts ~120 days (2 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Pneumonia</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DP_Sepsis</defName>
+    <label>vaccinated (sepsis)</label>
+    <description>This pawn has been treated with a prophylactic anti-sepsis serum. Their immune system is primed to prevent blood poisoning from taking hold. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Sepsis</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== NANO TIER ===== -->
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DP_CommonCold</defName>
+    <label>nano-vaccinated (common cold)</label>
+    <description>This pawn has been treated with a nano-vaccine against the common cold. Engineered nanobots provide near-instant suppression of the respiratory infection. Lasts ~60 days (1 year).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_CommonCold</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DP_Conjunctivitis</defName>
+    <label>nano-vaccinated (conjunctivitis)</label>
+    <description>This pawn has been treated with a nano-vaccine against conjunctivitis. Engineered nanobots neutralize the ocular infection on contact. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Conjunctivitis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DP_Otitis</defName>
+    <label>nano-vaccinated (otitis)</label>
+    <description>This pawn has been treated with a nano-vaccine against otitis. Engineered nanobots neutralize the ear infection on contact. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Otitis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DP_Tuberculosis</defName>
+    <label>nano-vaccinated (tuberculosis)</label>
+    <description>This pawn has been treated with a nano-vaccine against tuberculosis. Engineered nanobots provide near-instant suppression of the bacterial lung infection. Lasts ~180 days (3 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00556</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Tuberculosis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DP_Pneumonia</defName>
+    <label>nano-vaccinated (pneumonia)</label>
+    <description>This pawn has been treated with a nano-vaccine against pneumonia. Engineered nanobots neutralize the pulmonary infection on contact. Lasts ~120 days (2 years).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.00833</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Pneumonia</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DP_Sepsis</defName>
+    <label>nano-vaccinated (sepsis)</label>
+    <description>This pawn has been treated with a nano-prophylactic against sepsis. Engineered nanobots patrol the bloodstream and neutralize bacterial proliferation before it becomes systemic. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Sepsis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== ARCHO TIER ===== -->
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DP_CommonCold</defName>
+    <label>archo-vaccinated (common cold)</label>
+    <description>This pawn has been permanently vaccinated against the common cold by archotech nanotech. Their immune system will eliminate the respiratory infection instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_CommonCold</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DP_Conjunctivitis</defName>
+    <label>archo-vaccinated (conjunctivitis)</label>
+    <description>This pawn has been permanently vaccinated against conjunctivitis by archotech nanotech. Their immune system will eliminate the ocular infection instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Conjunctivitis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DP_Otitis</defName>
+    <label>archo-vaccinated (otitis)</label>
+    <description>This pawn has been permanently vaccinated against otitis by archotech nanotech. Their immune system will eliminate the ear infection instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Otitis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DP_Tuberculosis</defName>
+    <label>archo-vaccinated (tuberculosis)</label>
+    <description>This pawn has been permanently vaccinated against tuberculosis by archotech nanotech. Their immune system will eliminate the bacterial lung infection instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Tuberculosis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DP_Pneumonia</defName>
+    <label>archo-vaccinated (pneumonia)</label>
+    <description>This pawn has been permanently vaccinated against pneumonia by archotech nanotech. Their immune system will eliminate the pulmonary infection instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Pneumonia</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DP_Sepsis</defName>
+    <label>archo-vaccinated (sepsis)</label>
+    <description>This pawn has been permanently treated with an archo-prophylactic against sepsis. Archotech nanobots permanently patrol the bloodstream and prevent blood poisoning from ever taking hold. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Sepsis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== ACUTE HEPATITIS - INDUSTRIAL ===== -->
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DP_AcuteHepatitis</defName>
+    <label>vaccinated (acute hepatitis)</label>
+    <description>This pawn has been vaccinated against acute hepatitis. Their immune system is primed to suppress the hepatic infection and accelerate recovery. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_AcuteHepatitis</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== ACUTE HEPATITIS - NANO ===== -->
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DP_AcuteHepatitis</defName>
+    <label>nano-vaccinated (acute hepatitis)</label>
+    <description>This pawn has been treated with a nano-vaccine against acute hepatitis. Engineered nanobots neutralize the hepatic infection on contact. Lasts ~90 days.</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01111</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_AcuteHepatitis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== ACUTE HEPATITIS - ARCHO ===== -->
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DP_AcuteHepatitis</defName>
+    <label>archo-vaccinated (acute hepatitis)</label>
+    <description>This pawn has been permanently vaccinated against acute hepatitis by archotech nanotech. Their immune system will eliminate the hepatic infection instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_AcuteHepatitis</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== ANGINA - INDUSTRIAL ===== -->
+
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_DP_Angina</defName>
+    <label>vaccinated (angina)</label>
+    <description>This pawn has been vaccinated against angina (sore throat). Their immune system is primed to suppress the throat infection and restore speech capacity. Lasts ~60 days (1 year).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>5.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>0.3</directSeverityDecayPerDay>
+        <forceDirectDecay>true</forceDirectDecay>
+        <maxDiseaseSeverity>0.5</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Angina</linkedDiseaseDefName>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== ANGINA - NANO ===== -->
+
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_DP_Angina</defName>
+    <label>nano-vaccinated (angina)</label>
+    <description>This pawn has been treated with a nano-vaccine against angina. Engineered nanobots neutralize the throat infection on contact. Lasts ~60 days (1 year).</description>
+    <comps Inherit="False">
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01667</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>2.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.002</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Angina</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ===== ANGINA - ARCHO ===== -->
+
+  <HediffDef ParentName="ArchoVaccinatedBase">
+    <defName>ArchoVaccinated_DP_Angina</defName>
+    <label>archo-vaccinated (angina)</label>
+    <description>This pawn has been permanently vaccinated against angina by archotech nanotech. Their immune system will eliminate the throat infection instantly and completely. This effect is permanent.</description>
+    <comps Inherit="False">
+      <li Class="MedicalExpansionVaccines.HediffCompProperties_VaccineEffect">
+        <immunityBoostFactor>999.0</immunityBoostFactor>
+        <directSeverityDecayPerDay>5.0</directSeverityDecayPerDay>
+        <maxDiseaseSeverity>0.1</maxDiseaseSeverity>
+        <linkedDiseaseDefName>DimonSever000_Angina</linkedDiseaseDefName>
+        <forceDirectDecay>true</forceDirectDecay>
+      </li>
+    </comps>
+  </HediffDef>
+
+</Defs>

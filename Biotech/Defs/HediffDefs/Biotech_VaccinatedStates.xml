@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef ParentName="VaccinatedBase_WithComps">
+    <defName>Vaccinated_InfantIllness</defName>
+    <label>vaccinated (infant illness)</label>
+    <description>This pawn has been vaccinated against infant illness. Their immune system will combat the blood infection significantly faster than normal.</description>
+  </HediffDef>
+  <HediffDef ParentName="NanoVaccinatedBase_WithComps">
+    <defName>NanoVaccinated_InfantIllness</defName>
+    <label>nano-vaccinated (infant illness)</label>
+    <description>This pawn has been treated with a nano-vaccine against infant illness. Engineered nanobots provide near-instant immune response to the blood infection.</description>
+  </HediffDef>
+</Defs>

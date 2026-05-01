@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>MEV_VaccinesCategory</defName>
+    <label>Vaccines</label>
+    <parent>Drugs</parent>
+    <iconPath>UI/Icons/ThingCategories/Medicine</iconPath>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MEV_VaccinesIndustrial</defName>
+    <label>Industrial</label>
+    <parent>MEV_VaccinesCategory</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MEV_VaccinesNano</defName>
+    <label>Nano</label>
+    <parent>MEV_VaccinesCategory</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>MEV_VaccinesArcho</defName>
+    <label>Archo</label>
+    <parent>MEV_VaccinesCategory</parent>
+  </ThingCategoryDef>
+</Defs>
